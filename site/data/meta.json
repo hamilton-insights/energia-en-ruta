@@ -1,17 +1,17 @@
 {
  "carburantes": {
-  "actualizado": "2026-12-01T08:32:22+00:00",
-  "fecha_datos": "2026-12-01",
+  "actualizado": "2026-12-02T03:29:30+00:00",
+  "fecha_datos": "2026-12-02",
   "fuente": "MITECO",
-  "gasolineras": 11389
+  "gasolineras": 11380
  },
  "recarga": {
-  "actualizado": "2026-12-01T08:32:25+00:00",
-  "fecha_datos": "2026-11-30",
-  "estaciones": 12161,
-  "puntos": 36121
+  "actualizado": "2026-12-02T03:29:32+00:00",
+  "fecha_datos": "2026-12-01",
+  "estaciones": 12177,
+  "puntos": 36196
  },
  "noticias": {
-  "actualizado": "2026-12-01T08:32:25+00:00"
+  "actualizado": "2026-12-02T03:29:33+00:00"
  }
 }

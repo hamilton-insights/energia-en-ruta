@@ -1,5 +1,26 @@
 [
  {
+  "fecha": "2026-12-02",
+  "medio": "El Periódico de Ceuta",
+  "titular": "Precio de la gasolina en Ceuta hoy, miércoles 2 de diciembre",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOHlteG9oSkdreWNrRjdMSHZKVlJBSFBNRXhXbFB2NFlNb2c4NnRkVnRmMlpBaHZ1VlRPTEdnUWRzYzZBNWlBeGhmU3dJYWtiVVYzeVVFYnpZQ0dldklIUmRyYTNTQzZBN1FkU3NBWEl4UXNQTHgwM1l0dWpkZ2QwbS1LeEI1LUZGdlNz?oc=5"
+ },
+ {
+  "fecha": "2026-12-02",
+  "medio": "Red Uno",
+  "titular": "Choferes piden estabilidad y mejor calidad de combustibles antes de incrementos",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa213M2JRRnVkaGRDckZ4dXcwSjRQb0N5U3VMNG9GNkNDcjZaeXBCRWx0LUp6U1B6aVhHMnpfY3ZHOXBFUllzdDlwSVQtYVUtSmtUcGNocHctcVVOMXhLa0RhdGN2bWUtLUhnV3VhdHFxblR5RkdlZ0FMSFZncmgtSVdlZEY0V21GNHFfMXktdnBEODJPeTdnSF8wQ3luUDh2dHhJbzVSamVRTFY1Q3FGd1ZBTDdsdGFidGE1emJkWTgzZnY4MjM4?oc=5"
+ },
+ {
+  "fecha": "2026-12-01",
+  "medio": "El Diario de Madrid",
+  "titular": "Gasolineras más baratas en Madrid: precios de gasolina y diésel y ahorro al llenar 50 litros",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMnk2dFZHd1FlYWowS3Z0TEt4RE5DT2VNaEtRXzVsWE9GSkk5ckpzV2xKMGVCSjVESGw2c05Sbm03VTdiSGQwLURlQWp1QnVLWldQdjRvM1UyTEFab3ZMRXd5cEpHUjZreHUyMHBjbmFYQUlhQzdiLWNkUUdhQmotNkg1bEpEWE9qZ0JaVFlkcUVmbUJhZlEwY1REdTZsc2tva1pnNWN2NDNYVTB3YTFZRFlqR01QUDdtQUdjVWtnTjZfQVRGek1qT1dDYnRDejkxNmUyZGxRVDFjZ9IB3wFBVV95cUxPcnlwNXhMZFIzUHJZZ3VORWFRdVQ0VGVoUDlBalctUnE2TUJBRTFwSzJUV2N4dDZEZGNsY2dlZXBRRV9jc1JKUzNndjlKcnNqWVBoSEU3bVQ3bWdtaFlYYXV5ZHJGejUxOVprdF91Z3dlTDc1aW5BR2QzWElSN2p0aFJUaUY2dGp1dHlSTVNLc3A4NGlmeFpQWVVfSFFCSGs3YnpkVlJTQzhIbjRreWZONFFCaE8xWUx5Z282bnpjdC05cHlRTjA2THZ0QXljY1RHY1BhV0VqTGEyRE1nZjFr?oc=5"
+ },
+ {
   "fecha": "2026-12-01",
   "medio": "Autopista",
   "titular": "Las gasolineras más baratas ya de España: gasolina desde 1,15 euros y diésel desde 1,14 € el litro",
@@ -8,37 +29,16 @@
  },
  {
   "fecha": "2026-12-01",
+  "medio": "Málaga Hoy",
+  "titular": "Dónde encontrar las gasolineras más baratas de la provincia de Málaga",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa0M0dmk5Ri1BbElOYkt3SVhOd2d6ajd4aWxLVXgxam1kMV9SZHhDc1dnZi1XQkV2bEI5Z0kzUFZoTDQ0VmpYcEpHd1VaNk5mYWtPM3c0UmlNZFplUkdMSkZhM2JYakl5ZnBsNDZ5clpEWkR0NzF4UmJLYWI1anc0WHVtUWhudVZzUkxUbGRLZXBmSThpMW4xUml4bknSAaIBQVVfeXFMTmRkUXBab0hiNjJsRkxpQmVOOXNMUUk3dVhVTlEzZDZhT0MwRVFyV1o3bUJNdVJWaE5XMHRyMHRJOGtpN3dISG9Ia2k0a1RnSHRnQ1JEOV92bjNIVmozakVhSC1MdHp5aGJBcmVHbVllTEVmTFJMWDBzUTU3aHAtYl83MUZhNVI3cVp6ZDBKdnZaY2FFZlJUc1paYXVfQnZ4YWpn?oc=5"
+ },
+ {
+  "fecha": "2026-12-01",
   "medio": "La Provincia",
   "titular": "Las gasolineras más baratas de la provincia de Las Palmas este martes 1 de diciembre",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVJwaHBocFhhYklFNnIzdFJ0dHdCdmVIR0JOS2gzOUliYWFaZmpJS2ZnajZwLXNfSmdSMDc3eWRPWFc0OGdTUmtWa1BzRVpBRlJVaXVhVWt3T09xSURjamJ5Q1pKQ1dQQm5IM2JPalA4UURVV1pwYmI3QWhzVENnQ2hUcU5ZakNYZGJhVy0xQ2ZyMHRYZnFicmVWazBjUUhweEh6UUQ5SnXSAa4BQVVfeXFMTi0yZVJMYTlFUHgzRV9WVlhXNWtKbTEyUG5ZbXVDZFNsTzZ1M2hOUXdfZGhFdTRaTWc4NWUtcGZxMU9ZTGNZUzAzZWdPZnJkYzFKZE5ZX0JtQVhIeUF2ODI5SXRmQ0pQRnhnbDBfRkxQUlVQWk01Nm9wZ3dReWpqY3JCX19HVTdTcFl1MGNUeEhRUUxHRktEblVKUmExbzRLcWw2aW1zSm9mQld6Sm9R?oc=5"
- },
- {
-  "fecha": "2026-12-01",
-  "medio": "Extremadura 7Dias",
-  "titular": "¿Dónde repostar en Extremadura? Estas son las gasolineras con mejores precios",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdTVrLWVtdFJsaDBTRXBrb2Mta3ltZ3dTbUFJd0FLNmJ0TlAyNEVvLUxkeWlhOVhZME1QSFZNdkFaMDdsbWV4M0c3c181NzBBMldpTTRneWlsNDIycm1XQWZkUTJUNXRhbEczZE53bnFoaF9wSG52M0hLX2ZmREx1ZDNndFE5aVg1eEhpSGxPRWhBaDV0U2VyTm1tSUNwY1JzOTVhWA?oc=5"
- },
- {
-  "fecha": "2026-12-01",
-  "medio": "alertachiapas.com",
-  "titular": "Frailesca: 13 gasolineras venden la regular a 24 pesos justos",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlVma2QxQ1VxMTRmU0lIajEwbi0xak8ydTVQRVl0WWJHZlBlUTQwWUs1YVdzY3czZVRwdktWaUxPMjV4TDBoZ21DalFsZV94RC1IS1FTa3ZlYTVxbmxjTzhRRG1rV2tlRjQ0WU1kWlNUVmdORTExRTh4WWlNaVpZQVMyVk1NaDUwYnFzY2Rn?oc=5"
- },
- {
-  "fecha": "2026-12-01",
-  "medio": "El Periódico de Ceuta",
-  "titular": "Precio de la gasolina en Ceuta hoy, martes 1 de diciembre",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc3VFeHFCNjg1R1djRXJabmZKbGpGMTQyTFlGWVBJYkYxVDl0NXFsT2hWVWFVOWg4dmw2blhNTmZjUmVMSENraFJCTlNPdUctTm9RVE44bU1XZERsUjZ2emNQTkJBbTFDQ1FuU1lVSjhtcXVfZ1pHLUhudS0zLVRRV1JTYzU5dXNfeno0?oc=5"
- },
- {
-  "fecha": "2026-11-30",
-  "medio": "Madrid Norte 24 horas",
-  "titular": "Gasolina y diésel más baratos hoy en el norte de Madrid: martes 10 de junio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcXNNdTRRa1V2UU1TQVItNXBIMVRDaUxDX1RUcFhpSFdQWHRNRWJXMXNfMUhZVjNkNHo2VE5udUxzRDhmNXNxVUNXMWtKbkE0RHB5cmlfb3g3VzYyUkRpZzRRV0JHaC1XR1EzYmFBci1SSzE2cEthTmJZbTVCcXNiV015ZmZXNk5BOUxrMmVHd3V2RDRqSE5WSjVhb0J0NXF1ekVlcnl4SGRheml0U09TVW5TX0hMT0JLN2R0RHFJTG5yVUxGMGpycjQtZkMwLTFobXfSAdcBQVVfeXFMTmdPV1ZBaktlenpocFQ3dnVfSTNmZlhxVi1UZi1scERLU1RpRWZ0S3E2T3dxNF8wX3lxTUNLckJxcThsQXY3cnZIT2t1QXdVSUlDNWQ3Q2Jwckt3V2dBTU9fTzlOeUJSOVhCSGxjNkFxLVBVVUd1TDdEZFhreG9XOTVULVZSaUQtbXlub0VxWDhBeEhaeGo3LXNycXMwa1hXWXlhT18wM2ZNVklIekFlMHhNOW9vRkNzMk04MEdyNTdLVmoxY3NpTWpKcHp1SmplVnBWSG5ZMnM?oc=5"
  }
 ]
