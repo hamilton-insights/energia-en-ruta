@@ -1,10 +1,24 @@
 [
  {
   "fecha": "2026-12-02",
+  "medio": "Málaga Hoy",
+  "titular": "Una empresa malagueña triplica la instalación de puntos de carga para coches eléctricos ante el 'boom' del sector",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNEJUY3JhaVhMTjk2dTBSQy1lQXJVVXJDZXZPdkFLR0xjYXZfWnh6R0t3RWdDazBvVklWOFppSGdZUllqUDJpcGJUNTVfUTRMN3ZRdXRGNUQ5clpPTDFCc0czQ3pmUGxYdUsxR210a2pSbld4bEtFZFJkbU1QZTcteVVrY3dfbHNlTUhuaDNELUl6cF9fQ09YZFd2cGx0NElMekdxWjRmVzJaTVpfem5NU1oxN3dPVVlPSTBKZ0p0U0FVMENESVdnbUxoQdIB0AFBVV95cUxQWWw3ZzZfX2NpZFZnWDMtaU5hMkp3ZkNRU1lmQzBXR1N0T2hUVTRibXJKdkNTYTl2LVFTN1NfNHFvVlkxNEtCUk9tRTJhbjFkdE0tN3UtWU9HM1NTMnppcm9Yd3RfUENjcnRHamJYcHdlYXNFZl9HRWxMNm9JaG54QWJKdlBzMjdOdThmamJMZUMyWXZUTmcxcjFYYkphQlR5R3pETXQ4bm1JMk9aT0tVVDM2VHB0SjcyOXlGTS1kVExRMlBKZTExemJKQ1NPSVdu?oc=5"
+ },
+ {
+  "fecha": "2026-12-02",
   "medio": "El Periódico de la Energía",
   "titular": "El coche eléctrico firma un noviembre histórico: Tesla manda y las chinas confirman su buen momento",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQmZubE81bmpXSW91X1RhZ0lwRnEyLXRTLVhWNE45a0JGc3lVbk9mSUlsNXY3b3Zad3BtcUhIOVZYOEJfVG1nN0ZtcWg1ZVIxM1ZMelFjX1FsaGhwZ0l0WTVfMTEwY2VCOXRfQmozU3haZHpuQnNYSWYxTDJkajJxZnY4M0l2dlFZX3c?oc=5"
+ },
+ {
+  "fecha": "2026-12-02",
+  "medio": "Híbridos y Eléctricos",
+  "titular": "Las altas ventas de coches eléctricos son sólo la punta del iceberg: las marcas advierten de que la demanda real es mucho mayor y no dan abasto",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNRWc2d3hoazNnRW91YTZCaUw3Q0l6OXNCMWNEeWpGMVpRUVloLTU0d041d3lXU3huYWRJMEI2eWJ4U0h3UVo0QmtHaFpvWktFUnRLUEgzZFZ6RUtZdVUzYUhkbVk3TmE4ZGpjcUZneXlPdFRkSU90ZWlLUlhoUy1VVVN6Y29WUC1mZUNleFdFUDEwUjloc2N4WEZlTWduOHFLT2tlU3p1Z1YxVVRCa2ZqRWhZc2dRT3VnQlVWczUteUtjUGc3Q2NZSV9vZldHSlZVSkxxWUxvR3NRV0Eydm10ZWtRQklkalJMSXFFY3pNLXRGZnR1V2h2MGNoVU5lWjlLbVplUGxLdUJXcUQ1MWNtaW5TOFF0bWRIaWtMSnlOWVRMX1pfeDBF?oc=5"
  },
  {
   "fecha": "2026-12-02",
@@ -21,24 +35,10 @@
   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQjBCY0cwVUE2TlRoSGR1eFVXZ18yaS1FeExISUxnalJzX3lTYk1KMVlla1kwdUdacEQ4VVFHU0ROc0p1SDVUQ2IwM2lqdmVneXVwa0thcHB1UktacDJjWVo2VmczdWJXcWRZeGg3X2pDaXZVLVk4cUhuMGcxNGJ2TGlHVUw2dG5ra1RteTNKV1NMVmQ1OG5DVWRsLVZqR0hydDJSVXlwUWpHbzV4dFlXWlBqVWFQbnNjOHZDNHAyVUNOT2k0RXlVUDVVb3Z0QWdOdGN1RnAxaFJvQ21HR0d3TlEwcWgzWFI1dGVjamgyWHVFSVAw?oc=5"
  },
  {
-  "fecha": "2026-12-02",
-  "medio": "Híbridos y Eléctricos",
-  "titular": "Las altas ventas de coches eléctricos son sólo la punta del iceberg: las marcas advierten de que la demanda real es mucho mayor y no dan abasto",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNRWc2d3hoazNnRW91YTZCaUw3Q0l6OXNCMWNEeWpGMVpRUVloLTU0d041d3lXU3huYWRJMEI2eWJ4U0h3UVo0QmtHaFpvWktFUnRLUEgzZFZ6RUtZdVUzYUhkbVk3TmE4ZGpjcUZneXlPdFRkSU90ZWlLUlhoUy1VVVN6Y29WUC1mZUNleFdFUDEwUjloc2N4WEZlTWduOHFLT2tlU3p1Z1YxVVRCa2ZqRWhZc2dRT3VnQlVWczUteUtjUGc3Q2NZSV9vZldHSlZVSkxxWUxvR3NRV0Eydm10ZWtRQklkalJMSXFFY3pNLXRGZnR1V2h2MGNoVU5lWjlLbVplUGxLdUJXcUQ1MWNtaW5TOFF0bWRIaWtMSnlOWVRMX1pfeDBF?oc=5"
- },
- {
   "fecha": "2026-12-01",
   "medio": "Somos Eléctricos",
   "titular": "El coche eléctrico de segunda mano cambia de tendencia en España: su precio se dispara un 19 %",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaEFYT3dIRlVHN21aNEV3N1lKX2RpanNCZElsNlVsOVl3NXItaVFYX3V2bF8xSVZTdm9uR0dJYngxQ1l1eWVkckNmM2JjRFRxMDFPcUVIVmMtM183ckVKZXl1d1cyWkE3dUdSMWNIZmhEV1lBbmpmeDY4dmpZZjNudzZqRndIYU1yemxib2RIQm44dlNsb2JlZGhGaDFjV2FzM2VXd2xoTG9zUTMxeHFLUlhSNHpyQlhhQmVvb3Bjc0puZVNrdXhzTnhBWmZ6SVFvWUcyalVZRWVyR1JwdEhZ?oc=5"
- },
- {
-  "fecha": "2026-12-01",
-  "medio": "esmartcity",
-  "titular": "Valencia acepta una subvención para instalar 28 puntos de recarga para autobuses eléctricos",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmgyY0hYQjQ3RVF6bVIzYkZCbnJVdU8yTE5leEdqd3k4M0pvUnQyVkViOHUwOUFZUnRKXzNwa3MzRU5IUnhMNWJULVp3VEt5djZIc0ZfRFF0MEdxSXNMcGNsdTBkNVZXc1VFVTJBcFcwWldpWEdUMEdETWxmN1VqX3lPdllJMXc5RGNYSnZ2WnBDdldaa3BTaS10Qi1hZDZTUEo5eEQ1dGNMYVY5cUNaZA?oc=5"
  }
 ]
