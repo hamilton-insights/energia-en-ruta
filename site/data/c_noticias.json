@@ -1,10 +1,38 @@
 [
  {
   "fecha": "2026-12-03",
+  "medio": "Noticias Trabajo",
+  "titular": "El precio de la gasolina se desploma más de un 4% y el diésel baja también hasta 1,73 euros",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVVA2X1lWZDV6Ukdic0g0WlBaeW9DTkNjYUZTRG0xYjBldjRaZHphQlRkcjJzNWpaZ0F2ajE1U2pLaHl4RmZobEZBa3hpcFU0YVJwRk5MajJUOWI5TG94eDVfUmVCa0RpdTN2RVQyUVBQazhCMVMzWVBpVXVSLV84TFhWNXIzVHozYmZLcGw1N183akxmQjhqT2FZMzNkVF9rUnhtQVlsUUpwdlFZQW51MWFGVHVES253MkozUUhvUVpLM1dSazgxcU5sQktfQUlXWU0tadIB2gFBVV95cUxNb0djWnlMSVozVkFVcFRxVGcyWlAzQUM2RmdWRDIwNER1NHhMRmxaSWpCV0lKek5SNXRNbFFDNUJ2M2dHU3FITlBBZGxvRWRqdXYyek5Ub2VrbVZydTQ4eGxFczVsUzVEUDRBLUNmc1VyTnNZT0Z6d21ITVZ4dUdmLTJHaE5FX3dybUczdncycHVyUlphdVdDTy1ReDVBdWhfekkxN0xTVmxoQzlPaFVjTkQ4ZTRvQUdJdkJySHUyOEhFdVd4NlIxS05wVHZSVXZDT0JXdlo3Z19NQQ?oc=5"
+ },
+ {
+  "fecha": "2026-12-03",
+  "medio": "PressDigital",
+  "titular": "El precio de la gasolina suma un abaratamiento del 23% y se acerca a niveles preconflicto de Oriente Próximo",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRnZ0aUxJZkdqNFQtTDROdTR6bTZKbVZlTGZrYXJXNkY5WXFrSDc2S0lyRlFsUDBzdFRqMkdCam5sTHM4aE9QUlJ4ckdXT3Nhc1BnT0pmVEhWVzJIMjlZMGxzTXRVbE13R3o3b2VnTmpxdUNwalFYeG5IcVI3S1dqOHd0dWUzVDYzM2ItZXZvbEM2QzRtZGxTY3VoYWx1T1A0dmRqTUN5YlppYy00S0RFbXpCZ3J0ZjQzMjZmLXhnVFRRT2xDS215TExSRE5ZeVhoQi1HTEprR25HWUFVUGFF?oc=5"
+ },
+ {
+  "fecha": "2026-12-03",
   "medio": "Demócrata",
   "titular": "Precio de la gasolina hoy, jueves 3 de diciembre: la gasolina 95 baja a 1,473 euros por litro",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSQnk5YkNuUHVyYzJ4Y0lxTElHbl95Rk1RYTFHZTJSLURVUFlzd0dhRXJqT29IanNHaW5GaENaR1VCazVXRXpFb3VwTnJXMjJvdU14TkJiTm9oc3pwUW5qdlZiYjQxV2RjMWFLMjlpcVVSLXdsNlNEdkE5VdIBgAFBVV95cUxQUy1NdGlqZ01INVQ4ZFRqbzhTZlNkaFV3MHd3QWRqMWhoTTBPc1JGd2s4TWxkeHBtWEtuTnBNZ1RvVTUya3M3NW15d1RycS1xaUh2a2hJMHNKUHdQMTBOQ0h3b3N3V2Rhb1hsUmlqTDF1bzM3dWtmeUhYRjJuNElHcg?oc=5"
+ },
+ {
+  "fecha": "2026-12-03",
+  "medio": "Grupo Animal",
+  "titular": "Gasolineras en Cancún venden el litro hasta en 25.50 pesos e incumplen tope federal",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KTWZwandDTXNwVHFMOFBCbElZV3pjbGZUSVg2X0V5djhxQUxHVk1GcXlPNW9hLUNhcTJ6UUV4QTRjUEdOVjN1MUdmRm9ZQkU5b04tdlhITWQzMnNjRUxzRVNrdEgybUtBV1BTUFBvZG9ZeE9VaFNLenM3YjhpUQ?oc=5"
+ },
+ {
+  "fecha": "2026-12-02",
+  "medio": "Ultima Hora",
+  "titular": "Precio de la gasolina y el diésel hoy: consulta aquí las gasolineras más baratas de Mallorca",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZXQ4OVpfYllKeHFod3JTTG1FRjVKUDQ2R1BkanVUZlRscUZENC1DbWNXSWxXSkV5ZGozY3JQSmZmbUo5RWVfQS1xZEtwRnV2SzZMdGZEaDY3N3ZSdXMxeHBIT2hkQ1MyUUFZZGlIY1d6cTMzcUFPR1lmNzU4Nnk4TUQ0R1RBenZLVWREbzZhRWk5X29IVG45OGRDZFc1TkVoN1JyeENOYVpGQlB5NkxwSXk4T1Jocl9lNG8wVnRWcUluWkJkY1Q1ejNIZVc1dFJ2YVI2Y2NOU1BQZw?oc=5"
  },
  {
   "fecha": "2026-12-02",
@@ -12,33 +40,5 @@
   "titular": "Gasolina y diésel más baratos hoy en el norte de Madrid: martes 10 de junio",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdUEyOE1BZzJaU1NWaDlzRG9ScDZYWmZvU2hNVE94cEdlcml4dWJqRVJLN3dVa1JWWXJRZDR2Q2RjU0d5QzJlU01tQnNsYTdUczYwMjBvTTU3ejd2enJxTDFkTnBzVFhfZ1dHcmpoak0wZVBGMzZhMmhoNWVXdThROGNKT1Bxdk1WRVRtR05GZHh6T1VKZS1jZC1WWFR5eTVHYTRodnFUUENDMlhmQWxScVdsVnkyTUVLQ2pDcy1BZXlReTFuMXUwRNIBzgFBVV95cUxNSTlUMjdwNVpnRDFsbm5ucXBZWGxacmV5eTV1Smt4VUQ2c3E3ZWpCb29MZ0dMaGFveFd0ZTEwVXBMRmpOVHJRVjhtU2Y4T2RjZkRMN21mcGx4dFYxSmpHRkpNRFZpLXVLYWVlRDctTS1KcTBqNHNiVG50UDR3eHlod2RCYXVWcnh6U0JrTmYtckxyNlU1SlEyRENrdFJuZlpyRjFWN3FYTkNvalZ6S1lya05WT1FhRVpNUU5QV01IN1pqQ1RjSndac3lQMFZTUQ?oc=5"
- },
- {
-  "fecha": "2026-12-02",
-  "medio": "El Mundo",
-  "titular": "El precio de la gasolina hoy, miércoles 2 de diciembre de 2026 en Madrid: las gasolineras más baratas",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zcndabDRvQ2pvbXNVTW5LeVVzck1uRW1YV1hyVjlyNGxVQ1hITDJldzMwYm14TGNZcFdCeWRpalJpd3BtSUJoU01WaDNGWTRvQ25waFV5el9VQk5jNkdvc2JsQ2NtQTA3X0hTRG5fOGlXaVhEM1hn0gF3QVVfeXFMTzQza1d5MWtHUVQ5VmtlM3VBdTBhbXp2RG5ZaEdpbWx2dDc1c1FLbGc1bml0elcwTlZCbG9FN0tET1dickVUYkpoMmJJX05VTW8zNWxRd1BuVkQ1cHBuODFlLWpGMVdVdngxZ0VXUWlxQmktVi1DSjg?oc=5"
- },
- {
-  "fecha": "2026-12-02",
-  "medio": "EFE - Agencia de noticias",
-  "titular": "El Gobierno alemán aprueba introducir temporalmente un precio máximo a los carburantes",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmc1NlhZRnVCY29FNGE5ZlU2STZxM01pMFhia0lsX05KMzVDWGZIQ3JXMDBwR2NaVkNoS0c1WGpyaEcwTVA2NXpabFd2QUw3VTVBakpDcWFINVhiaHZ5SVl4RC1pYS1MVHJ4cXlsdEx1S3g4bW1kZm9pdDZWUUQ3ZlZaS2k?oc=5"
- },
- {
-  "fecha": "2026-12-02",
-  "medio": "Canarias7",
-  "titular": "Las gasolineras más económicas de Santa Cruz de Tenerife este miércoles: precios de gasolina y diésel",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaHJDdG5WdkN6bE9MWTJHNkNDN2pHc0QxN2NxUWF5VVVJVFUwUTBaMFd2VEZWdE1zSWZ4dVR6Z3ZhX3JfRXFoREhPeF9tUnBIUHhwRnhyWHNUdkFHRk1ZM0ozX1I2dG1YSUc1LU5oTkZ5N044ZEFkV1A0bTlDMU5ZUTVYaGZ5d1d2ampUNW9iYmZpSHZSY2lRc0R5eWxiVVB5RzA0Q2NCXzJUdHlWQmRtdUVKQlV2SjNuZUlqMnFCZmlfSUI5NVVrY25iZUl5dWxua192VTM2YjdBbzBCMGpJUm1pY0dITjjSAewBQVVfeXFMUFE5eHhmRmp2cDlIdmZHRFl5MVZnM2JFVHhyejlndkFGZF82V0xFWm1HbFI1dVRZNFphOVdMNVIyZDhKcWZvaHN4d2t5U1B3NWlDZWlfQUNsLXJCXzNHNjZmYXAzaElNWHk0cEpUNmFiSFVFVXJSNjNIN0lPcW9wR2xGc21fR29iVTBja1FQYkJNa3BJd3dQTXVSN1JCbm8tcFA5UWdkckRSWEJLbndvUlpvY2pSVWE3NUpQSUdhSDFLaW9KWWNENlhRaTZTRHZiUkdqV1h4NVNwZHBQQXZZYU5SbVNNdFpkcHpfRWM?oc=5"
- },
- {
-  "fecha": "2026-12-02",
-  "medio": "Motor.es",
-  "titular": "La rebaja de 20 céntimos caduca el 31 de diciembre con el Gobierno en funciones. ¿Qué sucederá después?",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZGtDNWRkQkp5NC0zOTdMYVhCUkh6ZDFmYVk1cXpWVGVUWFVONzhwNzF4RVRRT2cwejBjdTRxWlFxRUxjbkNmeWJScXB6R0JodVhCX2c0Vmk4eDdpWWx1RDA3MXpoYnBIVzJmaVFDTmlYNTd1cmJGLTdINTM0US1kM2dTWkl0UVpzaTZjWUNySkVQNjNmdDRhQWpGaDlFb2txTDgwS1d0UDdMS0NkeHloMDdBQ0dKZGxCQnFWMg?oc=5"
  }
 ]
