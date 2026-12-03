@@ -29620,7 +29620,7 @@ fecha,provincia,cod_prov,ccaa,combustible,precio_medio
 2026-12-02,Asturias,33,Asturias,diesel_premium,1.846
 2026-12-02,Asturias,33,Asturias,gasolina_95,1.541
 2026-12-02,Asturias,33,Asturias,gasolina_98,1.693
-2026-12-02,Badajoz,06,Extremadura,diesel,1.724
+2026-12-02,Badajoz,06,Extremadura,diesel,1.725
 2026-12-02,Badajoz,06,Extremadura,diesel_premium,1.829
 2026-12-02,Badajoz,06,Extremadura,gasolina_95,1.478
 2026-12-02,Badajoz,06,Extremadura,gasolina_98,1.701
@@ -29628,8 +29628,8 @@ fecha,provincia,cod_prov,ccaa,combustible,precio_medio
 2026-12-02,Barcelona,08,Catalunya,diesel_premium,1.749
 2026-12-02,Barcelona,08,Catalunya,gasolina_95,1.447
 2026-12-02,Barcelona,08,Catalunya,gasolina_98,1.675
-2026-12-02,Bizkaia,48,País Vasco,diesel,1.716
-2026-12-02,Bizkaia,48,País Vasco,diesel_premium,1.744
+2026-12-02,Bizkaia,48,País Vasco,diesel,1.717
+2026-12-02,Bizkaia,48,País Vasco,diesel_premium,1.745
 2026-12-02,Bizkaia,48,País Vasco,gasolina_95,1.474
 2026-12-02,Bizkaia,48,País Vasco,gasolina_98,1.67
 2026-12-02,Burgos,09,Castilla y León,diesel,1.705
@@ -29638,44 +29638,44 @@ fecha,provincia,cod_prov,ccaa,combustible,precio_medio
 2026-12-02,Burgos,09,Castilla y León,gasolina_98,1.695
 2026-12-02,Cantabria,39,Cantabria,diesel,1.723
 2026-12-02,Cantabria,39,Cantabria,diesel_premium,1.782
-2026-12-02,Cantabria,39,Cantabria,gasolina_95,1.494
+2026-12-02,Cantabria,39,Cantabria,gasolina_95,1.495
 2026-12-02,Cantabria,39,Cantabria,gasolina_98,1.708
-2026-12-02,Castellón,12,C. Valenciana,diesel,1.686
-2026-12-02,Castellón,12,C. Valenciana,diesel_premium,1.808
+2026-12-02,Castellón,12,C. Valenciana,diesel,1.687
+2026-12-02,Castellón,12,C. Valenciana,diesel_premium,1.809
 2026-12-02,Castellón,12,C. Valenciana,gasolina_95,1.485
 2026-12-02,Castellón,12,C. Valenciana,gasolina_98,1.712
 2026-12-02,Ceuta,51,Ceuta,diesel,1.674
 2026-12-02,Ceuta,51,Ceuta,diesel_premium,1.729
 2026-12-02,Ceuta,51,Ceuta,gasolina_95,1.475
 2026-12-02,Ceuta,51,Ceuta,gasolina_98,1.502
-2026-12-02,Ciudad Real,13,Castilla-La Mancha,diesel,1.728
+2026-12-02,Ciudad Real,13,Castilla-La Mancha,diesel,1.729
 2026-12-02,Ciudad Real,13,Castilla-La Mancha,diesel_premium,1.835
 2026-12-02,Ciudad Real,13,Castilla-La Mancha,gasolina_95,1.458
-2026-12-02,Ciudad Real,13,Castilla-La Mancha,gasolina_98,1.647
-2026-12-02,Cuenca,16,Castilla-La Mancha,diesel,1.714
-2026-12-02,Cuenca,16,Castilla-La Mancha,diesel_premium,1.839
+2026-12-02,Ciudad Real,13,Castilla-La Mancha,gasolina_98,1.648
+2026-12-02,Cuenca,16,Castilla-La Mancha,diesel,1.713
+2026-12-02,Cuenca,16,Castilla-La Mancha,diesel_premium,1.838
 2026-12-02,Cuenca,16,Castilla-La Mancha,gasolina_95,1.487
 2026-12-02,Cuenca,16,Castilla-La Mancha,gasolina_98,1.67
 2026-12-02,Cáceres,10,Extremadura,diesel,1.76
-2026-12-02,Cáceres,10,Extremadura,diesel_premium,1.851
+2026-12-02,Cáceres,10,Extremadura,diesel_premium,1.852
 2026-12-02,Cáceres,10,Extremadura,gasolina_95,1.491
-2026-12-02,Cáceres,10,Extremadura,gasolina_98,1.695
+2026-12-02,Cáceres,10,Extremadura,gasolina_98,1.696
 2026-12-02,Cádiz,11,Andalucía,diesel,1.709
 2026-12-02,Cádiz,11,Andalucía,diesel_premium,1.8
 2026-12-02,Cádiz,11,Andalucía,gasolina_95,1.466
 2026-12-02,Cádiz,11,Andalucía,gasolina_98,1.651
 2026-12-02,Córdoba,14,Andalucía,diesel,1.75
 2026-12-02,Córdoba,14,Andalucía,diesel_premium,1.834
-2026-12-02,Córdoba,14,Andalucía,gasolina_95,1.472
+2026-12-02,Córdoba,14,Andalucía,gasolina_95,1.473
 2026-12-02,Córdoba,14,Andalucía,gasolina_98,1.667
 2026-12-02,Gipuzkoa,20,País Vasco,diesel,1.736
 2026-12-02,Gipuzkoa,20,País Vasco,diesel_premium,1.822
-2026-12-02,Gipuzkoa,20,País Vasco,gasolina_95,1.503
+2026-12-02,Gipuzkoa,20,País Vasco,gasolina_95,1.502
 2026-12-02,Gipuzkoa,20,País Vasco,gasolina_98,1.698
-2026-12-02,Girona,17,Catalunya,diesel,1.689
-2026-12-02,Girona,17,Catalunya,diesel_premium,1.807
+2026-12-02,Girona,17,Catalunya,diesel,1.69
+2026-12-02,Girona,17,Catalunya,diesel_premium,1.808
 2026-12-02,Girona,17,Catalunya,gasolina_95,1.448
-2026-12-02,Girona,17,Catalunya,gasolina_98,1.651
+2026-12-02,Girona,17,Catalunya,gasolina_98,1.652
 2026-12-02,Granada,18,Andalucía,diesel,1.698
 2026-12-02,Granada,18,Andalucía,diesel_premium,1.804
 2026-12-02,Granada,18,Andalucía,gasolina_95,1.466
@@ -29686,19 +29686,19 @@ fecha,provincia,cod_prov,ccaa,combustible,precio_medio
 2026-12-02,Guadalajara,19,Castilla-La Mancha,gasolina_98,1.682
 2026-12-02,Huelva,21,Andalucía,diesel,1.762
 2026-12-02,Huelva,21,Andalucía,diesel_premium,1.853
-2026-12-02,Huelva,21,Andalucía,gasolina_95,1.531
+2026-12-02,Huelva,21,Andalucía,gasolina_95,1.532
 2026-12-02,Huelva,21,Andalucía,gasolina_98,1.732
-2026-12-02,Huesca,22,Aragón,diesel,1.701
-2026-12-02,Huesca,22,Aragón,diesel_premium,1.798
-2026-12-02,Huesca,22,Aragón,gasolina_95,1.474
+2026-12-02,Huesca,22,Aragón,diesel,1.702
+2026-12-02,Huesca,22,Aragón,diesel_premium,1.799
+2026-12-02,Huesca,22,Aragón,gasolina_95,1.475
 2026-12-02,Huesca,22,Aragón,gasolina_98,1.644
-2026-12-02,Illes Balears,07,Illes Balears,diesel,1.786
+2026-12-02,Illes Balears,07,Illes Balears,diesel,1.787
 2026-12-02,Illes Balears,07,Illes Balears,diesel_premium,1.877
 2026-12-02,Illes Balears,07,Illes Balears,gasolina_95,1.57
 2026-12-02,Illes Balears,07,Illes Balears,gasolina_98,1.714
 2026-12-02,Jaén,23,Andalucía,diesel,1.749
 2026-12-02,Jaén,23,Andalucía,diesel_premium,1.843
-2026-12-02,Jaén,23,Andalucía,gasolina_95,1.488
+2026-12-02,Jaén,23,Andalucía,gasolina_95,1.487
 2026-12-02,Jaén,23,Andalucía,gasolina_98,1.683
 2026-12-02,La Rioja,26,La Rioja,diesel,1.697
 2026-12-02,La Rioja,26,La Rioja,diesel_premium,1.799
@@ -29710,7 +29710,7 @@ fecha,provincia,cod_prov,ccaa,combustible,precio_medio
 2026-12-02,Las Palmas,35,Canarias,gasolina_98,1.555
 2026-12-02,León,24,Castilla y León,diesel,1.713
 2026-12-02,León,24,Castilla y León,diesel_premium,1.794
-2026-12-02,León,24,Castilla y León,gasolina_95,1.477
+2026-12-02,León,24,Castilla y León,gasolina_95,1.478
 2026-12-02,León,24,Castilla y León,gasolina_98,1.659
 2026-12-02,Lleida,25,Catalunya,diesel,1.66
 2026-12-02,Lleida,25,Catalunya,diesel_premium,1.767
@@ -29723,7 +29723,7 @@ fecha,provincia,cod_prov,ccaa,combustible,precio_medio
 2026-12-02,Madrid,28,Madrid,diesel,1.719
 2026-12-02,Madrid,28,Madrid,diesel_premium,1.799
 2026-12-02,Madrid,28,Madrid,gasolina_95,1.481
-2026-12-02,Madrid,28,Madrid,gasolina_98,1.69
+2026-12-02,Madrid,28,Madrid,gasolina_98,1.691
 2026-12-02,Melilla,52,Melilla,diesel,1.687
 2026-12-02,Melilla,52,Melilla,diesel_premium,1.727
 2026-12-02,Melilla,52,Melilla,gasolina_95,1.587
@@ -29731,28 +29731,28 @@ fecha,provincia,cod_prov,ccaa,combustible,precio_medio
 2026-12-02,Murcia,30,Murcia,diesel_premium,1.76
 2026-12-02,Murcia,30,Murcia,gasolina_95,1.461
 2026-12-02,Murcia,30,Murcia,gasolina_98,1.641
-2026-12-02,Málaga,29,Andalucía,diesel,1.752
+2026-12-02,Málaga,29,Andalucía,diesel,1.753
 2026-12-02,Málaga,29,Andalucía,diesel_premium,1.848
-2026-12-02,Málaga,29,Andalucía,gasolina_95,1.527
+2026-12-02,Málaga,29,Andalucía,gasolina_95,1.528
 2026-12-02,Málaga,29,Andalucía,gasolina_98,1.692
 2026-12-02,Navarra,31,Navarra,diesel,1.67
-2026-12-02,Navarra,31,Navarra,diesel_premium,1.792
+2026-12-02,Navarra,31,Navarra,diesel_premium,1.793
 2026-12-02,Navarra,31,Navarra,gasolina_95,1.435
 2026-12-02,Navarra,31,Navarra,gasolina_98,1.67
 2026-12-02,Ourense,32,Galicia,diesel,1.738
-2026-12-02,Ourense,32,Galicia,diesel_premium,1.822
+2026-12-02,Ourense,32,Galicia,diesel_premium,1.823
 2026-12-02,Ourense,32,Galicia,gasolina_95,1.476
 2026-12-02,Ourense,32,Galicia,gasolina_98,1.673
-2026-12-02,Palencia,34,Castilla y León,diesel,1.753
-2026-12-02,Palencia,34,Castilla y León,diesel_premium,1.843
+2026-12-02,Palencia,34,Castilla y León,diesel,1.754
+2026-12-02,Palencia,34,Castilla y León,diesel_premium,1.844
 2026-12-02,Palencia,34,Castilla y León,gasolina_95,1.485
-2026-12-02,Palencia,34,Castilla y León,gasolina_98,1.657
+2026-12-02,Palencia,34,Castilla y León,gasolina_98,1.659
 2026-12-02,Pontevedra,36,Galicia,diesel,1.725
 2026-12-02,Pontevedra,36,Galicia,diesel_premium,1.829
-2026-12-02,Pontevedra,36,Galicia,gasolina_95,1.476
+2026-12-02,Pontevedra,36,Galicia,gasolina_95,1.477
 2026-12-02,Pontevedra,36,Galicia,gasolina_98,1.658
 2026-12-02,Salamanca,37,Castilla y León,diesel,1.743
-2026-12-02,Salamanca,37,Castilla y León,diesel_premium,1.839
+2026-12-02,Salamanca,37,Castilla y León,diesel_premium,1.84
 2026-12-02,Salamanca,37,Castilla y León,gasolina_95,1.471
 2026-12-02,Salamanca,37,Castilla y León,gasolina_98,1.657
 2026-12-02,Santa Cruz de Tenerife,38,Canarias,diesel,1.672
@@ -29764,9 +29764,9 @@ fecha,provincia,cod_prov,ccaa,combustible,precio_medio
 2026-12-02,Segovia,40,Castilla y León,gasolina_95,1.471
 2026-12-02,Segovia,40,Castilla y León,gasolina_98,1.682
 2026-12-02,Sevilla,41,Andalucía,diesel,1.726
-2026-12-02,Sevilla,41,Andalucía,diesel_premium,1.831
+2026-12-02,Sevilla,41,Andalucía,diesel_premium,1.832
 2026-12-02,Sevilla,41,Andalucía,gasolina_95,1.489
-2026-12-02,Sevilla,41,Andalucía,gasolina_98,1.716
+2026-12-02,Sevilla,41,Andalucía,gasolina_98,1.717
 2026-12-02,Soria,42,Castilla y León,diesel,1.69
 2026-12-02,Soria,42,Castilla y León,diesel_premium,1.776
 2026-12-02,Soria,42,Castilla y León,gasolina_95,1.454
@@ -29776,28 +29776,28 @@ fecha,provincia,cod_prov,ccaa,combustible,precio_medio
 2026-12-02,Tarragona,43,Catalunya,gasolina_95,1.444
 2026-12-02,Tarragona,43,Catalunya,gasolina_98,1.639
 2026-12-02,Teruel,44,Aragón,diesel,1.724
-2026-12-02,Teruel,44,Aragón,diesel_premium,1.863
+2026-12-02,Teruel,44,Aragón,diesel_premium,1.862
 2026-12-02,Teruel,44,Aragón,gasolina_95,1.473
 2026-12-02,Teruel,44,Aragón,gasolina_98,1.645
-2026-12-02,Toledo,45,Castilla-La Mancha,diesel,1.727
+2026-12-02,Toledo,45,Castilla-La Mancha,diesel,1.728
 2026-12-02,Toledo,45,Castilla-La Mancha,diesel_premium,1.824
 2026-12-02,Toledo,45,Castilla-La Mancha,gasolina_95,1.475
 2026-12-02,Toledo,45,Castilla-La Mancha,gasolina_98,1.691
-2026-12-02,Valencia,46,C. Valenciana,diesel,1.67
+2026-12-02,Valencia,46,C. Valenciana,diesel,1.671
 2026-12-02,Valencia,46,C. Valenciana,diesel_premium,1.787
 2026-12-02,Valencia,46,C. Valenciana,gasolina_95,1.459
 2026-12-02,Valencia,46,C. Valenciana,gasolina_98,1.702
 2026-12-02,Valladolid,47,Castilla y León,diesel,1.702
-2026-12-02,Valladolid,47,Castilla y León,diesel_premium,1.792
+2026-12-02,Valladolid,47,Castilla y León,diesel_premium,1.791
 2026-12-02,Valladolid,47,Castilla y León,gasolina_95,1.463
 2026-12-02,Valladolid,47,Castilla y León,gasolina_98,1.717
 2026-12-02,Zamora,49,Castilla y León,diesel,1.709
-2026-12-02,Zamora,49,Castilla y León,diesel_premium,1.818
-2026-12-02,Zamora,49,Castilla y León,gasolina_95,1.486
+2026-12-02,Zamora,49,Castilla y León,diesel_premium,1.819
+2026-12-02,Zamora,49,Castilla y León,gasolina_95,1.485
 2026-12-02,Zamora,49,Castilla y León,gasolina_98,1.672
 2026-12-02,Zaragoza,50,Aragón,diesel,1.692
 2026-12-02,Zaragoza,50,Aragón,diesel_premium,1.782
-2026-12-02,Zaragoza,50,Aragón,gasolina_95,1.461
+2026-12-02,Zaragoza,50,Aragón,gasolina_95,1.46
 2026-12-02,Zaragoza,50,Aragón,gasolina_98,1.664
 2026-12-02,Álava,01,País Vasco,diesel,1.725
 2026-12-02,Álava,01,País Vasco,diesel_premium,1.821
