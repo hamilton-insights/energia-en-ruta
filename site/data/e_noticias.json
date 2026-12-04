@@ -2,23 +2,9 @@
  {
   "fecha": "2026-12-04",
   "medio": "Euronews.com",
-  "titular": "Alemania estudia acabar en 2031 con la exención fiscal a los coches eléctricos",
+  "titular": "Alemania y el fin a las ventajas fiscales del coche eléctrico en 2031",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVE3eFZBTHFFM1MxNE54eU5MV0kyVzcyTXBWWGF6OXRjV2pXV0Ewb3lXMkNZbnFyNTAzbUVDX0hOY1JubDAxNTNETVcwcDVEWjQtUzdvbzJsVXFWeHhhb2ROQ3g1c0t0cHAzSk50Tm5MenRuVHBkYXM2MS01cm1PMHBWUENKSndmdE1PdUpsMUpRLTY0UUtnRERrQ3pOcnhWclV1VUs3NUNTQk41d1hMbVdKVQ?oc=5"
- },
- {
-  "fecha": "2026-12-04",
-  "medio": "Diario de Burgos",
-  "titular": "Detenido por robo de cobre en puntos de recarga de Burgos",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWnpWYnZVdEhxWW5sUHowTVNYUG1GeDF4LWNMbnVvVERGY2pPLU9FTlpJcHk1am8zUnM5TWsxRmdhUFZWay13bXJTODhVVmQwcS1qbUp2Z1pQY1RRZF84UndtZmNEZkhfRjBLWFd6TWRBTkotVUZHV0tKX2tSdENXMUJEb0lVQ0FCNVpCTl84TGo0UktqOUFic203NnZPbVNnYUlrQ3YtMHIzNW9kWFZONTl6TWhuLXBtOVY1dl8wcDZ5UUszS0p3TWtJdVYyX296RkQ5VFJ3?oc=5"
- },
- {
-  "fecha": "2026-12-04",
-  "medio": "La Tribuna de Ciudad Real",
-  "titular": "Policía y bomberos ensayan actuaciones ante coches eléctricos",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHFUbVZ2c2lOSV8taXd1aVNhUWtrTG9xOVotU2FtYndKQ1RoYl9FLTlFRnR3SkVUaXVkQjJkUlp4c1lXdjdjX1dNNzdNSk4tSXBoNUVEcTJ3Zk9PSWJhNkotaklwR0szdTRnVjJveEswN1pjNFhyM0RzTkFYdTJNYzZvdWMxbmlib2tHdHZhVk9vYmNBOW9jRnh4T3ZUdzBaaDBjdXExeHlJTmVXOTNuRzNsWlhpYkZrcHdrNDYxYmNSNTZZWjBYUUQzanBlOUdudE4wMjZUeTlCamt2ZUxvTm1WM2c?oc=5"
  },
  {
   "fecha": "2026-12-04",
@@ -29,6 +15,20 @@
  },
  {
   "fecha": "2026-12-04",
+  "medio": "La Tribuna de Ciudad Real",
+  "titular": "Policía y bomberos ensayan actuaciones ante coches eléctricos",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHFUbVZ2c2lOSV8taXd1aVNhUWtrTG9xOVotU2FtYndKQ1RoYl9FLTlFRnR3SkVUaXVkQjJkUlp4c1lXdjdjX1dNNzdNSk4tSXBoNUVEcTJ3Zk9PSWJhNkotaklwR0szdTRnVjJveEswN1pjNFhyM0RzTkFYdTJNYzZvdWMxbmlib2tHdHZhVk9vYmNBOW9jRnh4T3ZUdzBaaDBjdXExeHlJTmVXOTNuRzNsWlhpYkZrcHdrNDYxYmNSNTZZWjBYUUQzanBlOUdudE4wMjZUeTlCamt2ZUxvTm1WM2c?oc=5"
+ },
+ {
+  "fecha": "2026-12-04",
+  "medio": "Diario de Burgos",
+  "titular": "Detenido por robo de cobre en puntos de recarga de Burgos",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWnpWYnZVdEhxWW5sUHowTVNYUG1GeDF4LWNMbnVvVERGY2pPLU9FTlpJcHk1am8zUnM5TWsxRmdhUFZWay13bXJTODhVVmQwcS1qbUp2Z1pQY1RRZF84UndtZmNEZkhfRjBLWFd6TWRBTkotVUZHV0tKX2tSdENXMUJEb0lVQ0FCNVpCTl84TGo0UktqOUFic203NnZPbVNnYUlrQ3YtMHIzNW9kWFZONTl6TWhuLXBtOVY1dl8wcDZ5UUszS0p3TWtJdVYyX296RkQ5VFJ3?oc=5"
+ },
+ {
+  "fecha": "2026-12-04",
   "medio": "Coches.net",
   "titular": "8 consejos para viajar en coche eléctrico con tranquilidad",
   "resumen": "",
@@ -36,9 +36,9 @@
  },
  {
   "fecha": "2026-12-04",
-  "medio": "El Debate",
-  "titular": "Bruselas se olvida del coche eléctrico e intenta sacar al automóvil europeo de la UVI con los híbridos",
+  "medio": "EcoAvant.com",
+  "titular": "El auge del coche eléctrico agrava el problema de las baterías usadas: el 43% no se contabiliza",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMHl0R1JFSG5tMGpzMlRFTmowVU9qbVRTVTdZRjBramR4cXYwc1UzTFl0Zy1jaS1PeFZrS2NiQlFhUEI5N3lsaWl1c2kwS3NLem9mVkxSNUliWjdJb0tQMGhjUzI0X2FkdzlqQzN3cnVBS3gyTTRxb1BWTVQ1amgtdHNsZUo4QlpWSjRCNVNmOHB2dENjai1mckljYVdiM1ZaOVRIVC1lc3BabnpGV00ybUVMWjVKdkZJazVIbWdFTUh5Uk1PMkZuNWtB0gHPAUFVX3lxTE41RDlMUEpocWVVeHJLWEh3UVlpTnJDSEN1R2ZWbDNIeHpBaUYxRlNOYTBwYlYzNHZ3bjBCcHlpZ0NERUxpcFlmWnVEZXgyV3VCNXFSX2NCci01TDMxbTV6MndBVXZmWnpQMTl1SnQ3TU85ZEJxbTZBVW5JWmFzbTlhZ0FRZFNzSUZmQ1daOUlyWjBTLTYzR3p3TGJCd2dxOGNtTDNfWGk4UUFaTkNjT1o3czZxQjhGYjFiWFdsXzVQcHl6WDlpMHF0eUwydnhBcw?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGRLbF9pLVZTSm9ZWXFJOWxOT0NxLV9rZjlXNmxkWnd4eG5Tdk5tZ1hCZDN2c3FJVEdlZUVOaFFSRHJ4QThhU0ZOdThYT3pxbmtoSEVOZFJyZkRINHJFaW50ZkpBTDhqczZnMml0UnpyVHVGMmN2cS1pV2NuUWdFNnMzbHAwbkZHb2ZSVENtdjNVQkZudXkxbFY1dnN0cjR3Y3fSAacBQVVfeXFMT2c1di1jYU80dVU0Rm9DX0o3dnA0SmotRTJla19YUzFQb1BlSDd4REtBYkFXRS15UURrdlRHcmdKZFp6UWNWOUNNX1A1RXlzYXdOWnNQUW0wYzIxRVRVbnZOeHktTjVXa1JDVUZXdHRZV1BDOC15NU9NU1l2dzVMUUZ0MTVaNmlvZm9FSTIyTlJsM25GYzgzSFRURE52WElmeFF6aXMzNkE?oc=5"
  }
 ]
