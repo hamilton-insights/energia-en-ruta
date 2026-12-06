@@ -1,17 +1,17 @@
 {
  "carburantes": {
-  "actualizado": "2026-12-05T19:33:02+00:00",
+  "actualizado": "2026-12-06T08:34:04+00:00",
   "fecha_datos": "2026-12-02",
   "fuente": "espejo GitHub",
   "gasolineras": 11378
  },
  "recarga": {
-  "actualizado": "2026-12-05T19:33:05+00:00",
+  "actualizado": "2026-12-06T08:34:07+00:00",
   "fecha_datos": "2026-12-05",
   "estaciones": 12178,
   "puntos": 36204
  },
  "noticias": {
-  "actualizado": "2026-12-05T19:33:06+00:00"
+  "actualizado": "2026-12-06T08:34:08+00:00"
  }
 }
