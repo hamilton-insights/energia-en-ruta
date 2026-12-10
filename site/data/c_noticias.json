@@ -1,5 +1,26 @@
 [
  {
+  "fecha": "2026-12-10",
+  "medio": "EL PAÍS",
+  "titular": "El gasóleo encadena su décima semana de bajada de precio, pero sigue por encima de la gasolina",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLXZHdC1aalN6c3NScm90YUNhT2tNQW5fRi14cy13UWNLcFlCRG40a3JUaGlYbGtJQnVQM0kyTXRCSDdmYVlBVjB2aVJONVFRQ1NlRzVhWHBoY3B0ZEVDRjE4aUVOOExZOVpMUmJZWncybVgtQmFDa01YcDBkUFJtQkhEX2dDWWpiTnYzMWVteEdyM0UtLU15ajBwNEhMWVBUeWRFUzBsWXRvbWlrRWt2aFFIbXVsMHZnUVQzbl9jemdaVHczaTYwaVZOZG5HMEVmX0dv0gHnAUFVX3lxTE1fSTBjeXBYUE9qZXBHUVhvZmxONzA0anhhMHk4WkRmaVlQRl8xaDlveVlwTEdmY0JJdURaRWJCN2FvVmRZWHhWYmZLN00yLWxHNkRmbWxjSFBEVDhxOVU3X0JZdGxYZXk1bVBONzVHdWxncjZ3bzlOS3E3YlBURENDZEY3aGpqUjhQTE44OFBqX1JVaU1jWElmQjZnbWlwcEtaeXBfX0pFZWRvVnJSMGhlc25sdTZpZUpVQU16Z1E4RVIyZDR0a21ZLWxpQjVRaDYtS2RRV3dWano2eHFUcnNaTDNJS3hJMA?oc=5"
+ },
+ {
+  "fecha": "2026-12-10",
+  "medio": "Diario Palentino",
+  "titular": "Los carburantes: precios previos de la guerra de Irán",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZFptbUJVTjV1cE5maTZlcmM1VnRlNG1BSml5eGdkWEV3RmhId3lCRzBfeGE1ZzFFZkw3NG4xZFNtakt4R0hId2xlNTFKRWNkOHlKSHFxcU01dkw2LWdYRExkMkZYYlFkMWRaTlQ3Yk8waFhQS0d5X2hJMnNKSWloNURuemJpRnZmcERnSklnVjZuaWNGU3Bwa3FJNjZtSjJ2ME9qMG9MZUQ0TUNnS2xBYmxLVk9oOXV1cVVjdkpIQ2llVDhvMTJiWFZkR3FTOWVR?oc=5"
+ },
+ {
+  "fecha": "2026-12-10",
+  "medio": "Demócrata",
+  "titular": "Precio de la gasolina hoy, jueves 10 de diciembre: la gasolina 95 cuesta 1,458 euros y el diésel, 1,683",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CSzM0SDNFZXdaUVh6b2xLT2tkNHJUV0hPQWpCeG1MWHpKY0Vxb3pPM1FKRE55ekNOblYtQkRKenpHTTNNWlhvaktzd09VR1I5WmtDRW5wd0hROHhuYU9YOUJVYU5NWTJSNFI4RnFzRldHM0N2WURrNDd0Y1LSAYIBQVVfeXFMT0JxZzcxNG5ndE1sWVZQUFNSWWhaX3F6SFo0eXZ3SnRZdG5BTk5MRjlXOElYRzNheTdmdWk2UERVVmdtdzB6Q1EyS2s1VFhvd0M0WG9VdFc4b1QwcGJZV1FyeUhaenVxa29wRFluVzdjc2hva2htOHdqQXJjYVpnTWxZQQ?oc=5"
+ },
+ {
   "fecha": "2026-12-09",
   "medio": "Ultima Hora",
   "titular": "Precio de la gasolina y el diésel hoy: consulta aquí las gasolineras más baratas de Mallorca",
@@ -15,30 +36,9 @@
  },
  {
   "fecha": "2026-12-09",
-  "medio": "Canarias7",
-  "titular": "Las gasolineras más económicas de Las Palmas este miércoles: precios de gasolina y diésel",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdUtuUnNQM1QtTUNSaklvYmtSMnlIdHhVRVpHMmxZZWNtRnZuLWZqeHJYSW5qWDNvMm5iU1dZX0xiM2ZLQkUxaWhnbWdldnExU204VkNZc1dFdVRyYUhJRTJKM0hQaVZDSjRxTTctTnlLLUtmWlJ4c0hBd3lpbW9PS1pRVnVBSmhXUjhIRE51eC11MERCYmNWQkV2cDVya1BsbXNkcjZkcmxZMlJISWVwSHE1NFM4bG5XMnNzTmU3Z2RTM1luWnlGMkEzWndvVm1VMS1sQWJUUdIB3AFBVV95cUxQQzFwMFptUEpjam9LaWlwWU1oVGRqWmd1QkdUZ0pZT1MxSnlRUlRfd3p5UjlsN25ocjFiZ05kVjJhWG5kdjB3SUR4RVZza252c3lJTkhlSEQ2TTRwaDR2dEIwNUNyQ211MjU0dVhXZ3JWbmtaRVBUUHc0WFcyUFI3elpPZ1gxU0pqeGVoTjhOM05UOWw3bUl1aXhvTDRQeUVucURYbk1VLTFMRzRJN1hXUDBoLWpsek5WZmdlTUJndFJ4R3QweE9TMHFfd0lVQUhaVVBUeldNNklESVg5?oc=5"
- },
- {
-  "fecha": "2026-12-09",
   "medio": "Instagram",
   "titular": "⛽ Por primera vez en meses, el precio de los carburantes da tregua y vuelve a niveles anteriores al inicio del conflicto entre EE. UU. e Irán en febrero: 📉 Gasolina: 1,46 €/litro de media. 📉 Diésel: 1,68 €/litro de media. Después de rozar los 2 euros a finales de",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZdXpnUTdyTmpaZ0VZSXNQR0JfdGl3bVI3Q3hKektGWjJvdk5ySDM0OHVXbXRRUXpzc3VsazJNTm02TzBydnkyTzFqbGdmUUlKTTVGOUpn?oc=5"
- },
- {
-  "fecha": "2026-12-09",
-  "medio": "El Periódico de la Energía",
-  "titular": "El precio del gasóleo cae cerca de un 1% en el último mes y cuesta menos de 1,7 euros",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3BKdUM2aWpoN1ByODJGREpfSjEza3Z6MzBWdG51R2RoZEVlN1JfY2Vvd0t4TWZFMmtiaDh3bjFzdlJyZk10by1tMDZUSWxXQmprM0VqTmE2UHlXel82ZnpmcVpOaE1jVU1xd01jTnV0TXQtdDF5ckNKamM4RkJ1NDE0ZXVuOVVibGU4cDctTl9jV0RGNlU0ZEp0cVE4NWo1UzExalRUVlVDeGR2Y3FITlVidmQ0bXViVU9TWA?oc=5"
- },
- {
-  "fecha": "2026-12-09",
-  "medio": "Madrid Norte 24 horas",
-  "titular": "Gasolina y diésel más baratos hoy en el norte de Madrid: martes 10 de junio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd01uS2M2WnBIMzlzZEJvQWpDYi1wZF9vSzJuMkFxYjBMMnROcTFDTHcxYjhZaGZwaHpTdFMxaGRxS0o5MWt1QTZOczJLMEItZUYybTQ1R1h4Z2Nlb0ZvVVU5SmhhOEpYMjQ4VEVMLThqODdRMGJORUlHOFRTTnRBUTNGUDRfaGFraThEM0dTU3lBUU5uMV81NnROejNaQXh0WFg5ajdJWXhjR2psbnhqdlR3SV9BXzFEcnZMaFJMVF8yMGZqaC0zdGNSWUk3RWtIMUxHZUJjTEZZOEluRFNuU0ItMFPSAeoBQVVfeXFMTUFRbjZpR0pyWFJJa0R6MmNScWVJUV82OUQ3WHEyTTNXb2x2eHNfR2h6T1Z2RTNwUldWWmtRSFpfNDBLNFBsM1dfZUp3SUlhVzl4YWRjR1pWTng0cXBuRWhfcDNReXdScEdLVjc1ZmZKTHVwN3F4QWpQdHQyN2RHajRLZ2xnQ1dUc3RjNWxQZXhuYmdfdGhIdldmNkFsWnlTUkhYU05HRzdZRExSbFdPZ3RDTjFFTGhqSGJGNnU5cHF6bUJRUEluNXNsVHI5MGZYQzE1enA4Y3pEUUFJNGt4ZHVSOTRpcG9sXzJB?oc=5"
  }
 ]
