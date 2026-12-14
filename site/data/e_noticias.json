@@ -1,10 +1,17 @@
 [
  {
-  "fecha": "2026-12-13",
-  "medio": "El Periódico Mediterráneo",
-  "titular": "Castellón afronta la era del coche eléctrico con talleres sin adaptar y sin FP especializada",
+  "fecha": "2026-12-14",
+  "medio": "Somos Eléctricos",
+  "titular": "Ford mejora sus dos coches eléctricos antes de su desaparición: más equipamiento y hasta 635 km de autonomía",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVZrbzV3OXBmX0tESVdCXzBuRkkyU0JSRUhkMVNYOXQ0bFZiN0JQN3NUcUdBNGZmOHpYeTFpd21lOVVvOGxfVXRHanhsNFdmNG1wVHlpbW1aSllVQ0E4cVhaRHRkc1djNTlBMmVaeFpjaEdfSGVKZ3hpYXVjN0ZobWJXdjRqX282U2VvV3cwR1FmdkpucEdvT2o2bmZ1NExQT2VwZUh0c29iN3RYeG1WenZiQ1BTLTdLcTdYdkpGRC1rbFNybmfSAcsBQVVfeXFMTno1dUN1RjVYR3N1TFFjVVV3aDEzMUNMVjhwWFNkWlJMRFh3blhrQUktT20ySkRvb3hJbmlNU1ZZSllkcFItR1lJd20xamJWT213YkptdWItUlVEZVZ2Q2NDR1h3VVQzR2ltRnhITWE3Rk83U2t3VGtDQTN6ckNxWWNVTTkydHBrZld3cHB2c01qZjkzR0lZeFIyZGlubWNXRC1KVU1wMk1CY25tSVlienV3eEVRNVVwNTdSMGVCS1JFaHA2UUtoVTc5RUk?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQVNqZzNjVjR3b0lKNDc1aUk4bnFDZ1lQTURzcDVOLUVCb3BZMUJaSDVHQXFpbkVBVlBoeFJtelpEMHJzblJfSjNSV1dreGlmVXdVUkJUeXFoRkFTOEh6RVlLOHVpaFBCNFM1VlI0RDhTWm1SN1J4NkpmUm9EUlIwMVNpakFldU54WWRONWdYbEtlTi1KOGtqejEyczhpb05xa3YzMHNUTDV1dEpWaTN3NFBKOEdXVnFjSUNjMkVaT3VYVFFOUVlTQm5SdkxoRVAtRUQ0V2dKYjJrWl9DQkl3cHd5cVJQLWZCUWRxbUNuVHhDcmwz?oc=5"
+ },
+ {
+  "fecha": "2026-12-14",
+  "medio": "Autobild",
+  "titular": "Solo para coches eléctricos de hasta 2.000 kilos, la revolución de las baterías que planea Renault",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaF9Tek5ZRk4yRWtSTWNoWE1ZY2VwWVdBWkQ2NFhKeHNXM2ViWTBPYjlURWs3NVp0R041UGpxc0pWajVsQXIwd0tsd3N5UWZfTUdKZjUtMHNWRUJBYTB4YlJIUWNDc0psSEZSVzVxNFhLZkxsckt6SGVCRG9sOU1MWHZZNmxZazlwb2E5RWdsOVE1NUdFQThYSTY3aEJFNmFZMFdxS0VSbXRHTjRBQ3BOMW82amJOc2pMMTBldjBGbHpFR3Q0aHh1c3ZzX1FLV1VfcTM3M3JnSnZIWnM?oc=5"
  },
  {
   "fecha": "2026-12-13",
@@ -12,6 +19,13 @@
   "titular": "Leapmotor B03: el coche eléctrico que llega a España por 20.275 € sin ayudas del Plan Auto+",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JMGdVUkJjUml4b3hoM1h1U1VmaXp2REpXdm5KalZzWG9yWWd6dnhIRkVwODY0dVZ6bTdkak12am5OVktacDRyWlYxRjNJVk9VMzJwWEE2MFZFT0l2TlBpcTVqX3JWSEhHOU9reE13R3RIeUdqeU5fRC0zcWI?oc=5"
+ },
+ {
+  "fecha": "2026-12-13",
+  "medio": "El Periódico Mediterráneo",
+  "titular": "Castellón afronta la era del coche eléctrico con talleres sin adaptar y sin FP especializada",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVZrbzV3OXBmX0tESVdCXzBuRkkyU0JSRUhkMVNYOXQ0bFZiN0JQN3NUcUdBNGZmOHpYeTFpd21lOVVvOGxfVXRHanhsNFdmNG1wVHlpbW1aSllVQ0E4cVhaRHRkc1djNTlBMmVaeFpjaEdfSGVKZ3hpYXVjN0ZobWJXdjRqX282U2VvV3cwR1FmdkpucEdvT2o2bmZ1NExQT2VwZUh0c29iN3RYeG1WenZiQ1BTLTdLcTdYdkpGRC1rbFNybmfSAcsBQVVfeXFMTno1dUN1RjVYR3N1TFFjVVV3aDEzMUNMVjhwWFNkWlJMRFh3blhrQUktT20ySkRvb3hJbmlNU1ZZSllkcFItR1lJd20xamJWT213YkptdWItUlVEZVZ2Q2NDR1h3VVQzR2ltRnhITWE3Rk83U2t3VGtDQTN6ckNxWWNVTTkydHBrZld3cHB2c01qZjkzR0lZeFIyZGlubWNXRC1KVU1wMk1CY25tSVlienV3eEVRNVVwNTdSMGVCS1JFaHA2UUtoVTc5RUk?oc=5"
  },
  {
   "fecha": "2026-12-13",
@@ -26,19 +40,5 @@
   "titular": "¿Cuánta autonomía pierde un coche eléctrico en siete años? Más de 4.000 propietarios responden",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObkdmSFBodFFyY2l4MG9ITXJKd3RLVkxjYWY5TUtzZ3BDdGZ6OXBMaW1BazdVRnhhd3VSQkJtYy1HOUdSbkdUOWhZS0pUNFUyQ2pPX0xOVWZISXJpU2g0aGZNTDRCaEJ0SWZBVktwZ1ZCRjJzSWNidlRiTHM2dUU5R1hBVzhGNDBpemhDM205cWtFamdvcEVHZWktUk5mVnNGQ0ZadVFwYjZwdjRuV3c4cDhTdjdaSXAxVk0ydjliQUpRWV9zTllOYkZQZkQ0UE1CbUw1YUw5N1VkRFZlbWVsZlgtWWdiMFFLU0tpNWhjcw?oc=5"
- },
- {
-  "fecha": "2026-12-13",
-  "medio": "Somos Eléctricos",
-  "titular": "Europa rectifica su estrategia contra China: estos coches eléctricos también serán «Made in Europe»",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTlB3YWNSYUgtcmZxTjYtaFlmR1UxV3pIeURod3hoRk1HN1pfeHJLZ1cyU3JDTmY2bGYxa3BDQW5TOTZ5R01TQXdGaUZ5Nl82VUhidWJ2X1JDZFZXUm5uWFNqVHlsbURRR1RuaXVUMF9xSjRwVmdpNE9oUjMxSlV2T1JBbTZWS1pxVExQSG5rNHFZa0szdUl1eFFVN0Jtanh5dGJfLUFvRnNXMWJpUEpWTDNqSU90T0piTkxTR0d5QlNGVmhGNHVVM2Zfdy1ncnpSY1dsNE5zak1aUHFteTgzRExwM2hsOVRYRDJXQw?oc=5"
- },
- {
-  "fecha": "2026-12-13",
-  "medio": "Motor16",
-  "titular": "Mantenimiento coche eléctrico: las revisiones que tu taller aún no puede hacer y las que sí puedes exigir",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd2FHMG5RcHBlbVJoYWwtODJJYmhsQzJVNjVlYzZLZDVyRHFaYmV3RXdJalU5LU9EVFRqY1JSaW5pMmxvV0NDbTVxX05iU252R01iTzRqNnhiYXpIZ2d4LTRCZVNPZHFWY0ZhZXc4Q3RRMElFdzYxcW9aYkhhcDljdEdxOHhJV0hZSlNrWHVESGlKMzdaa3Y2cg?oc=5"
  }
 ]
