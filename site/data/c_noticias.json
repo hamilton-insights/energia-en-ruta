@@ -1,10 +1,31 @@
 [
  {
   "fecha": "2026-12-15",
-  "medio": "Valencia Plaza",
-  "titular": "La bajada del precio de los carburantes da un respiro a la inflación en la Comunitat Valenciana",
+  "medio": "El Mundo",
+  "titular": "El precio de la gasolina hoy, martes 15 de diciembre de 2026 en Madrid: las gasolineras más baratas",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRzBobFZDZ0pUNmIxUHZJV0duMjFQNUx1dzZDQmlYRlltMTZsU29HcDNSZXp0NEhCVlJuUHJ5SHRIcG5HZWhRRkpmU2Jfd2dza09IUHhWUTYzN3VMYTRhZjRlQV9ZRjE3dzBYNlJSQ0I4bmsyckh2RWl2eDdNQ3VobE5BS0Q5Vy1GWEdkX2V1VjloakhFdkN1aTRNaHBvS2I1RVdxT1p5dW1qamx5Q1lkMVdCUXIyTHFpbVFSbTdJdnNFWlpzQURFTUczdF93cVBWaXo5d0tWVi1aOGYzYTRFRExYMnFacVRFM2tyaU9R?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTzJRUnBwTUN6dHcwUk5tVTVGMWdBVlQ4eUNJT1lFbEhiVWkwMDdiclA2S0VYT1FMcTEwM01fbDlkdm9BQmFoZnR6S1lmcVVHMFhjZXJsZTJPX3gyQzMyTUtUbTNIVmNNYzAxaTh5VzZEOEFHMVpv0gF3QVVfeXFMTXhPNEpyTGJHcjVWZmJTYjFncWd4RzhVdkVmak0wTGU4bnp5TTRMTVJIVVlkRFc4UTAyZ1RrdkZJV2N6dHg5dWNIU0tPZFZEZUFvMjEteGxlLW4xWHhIakhVOVlORHZMajRFaEV6MkZPcEd0blZFNDA?oc=5"
+ },
+ {
+  "fecha": "2026-12-15",
+  "medio": "Ultima Hora",
+  "titular": "Precio de la gasolina y el diésel hoy: consulta aquí las gasolineras más baratas de Mallorca",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMUljMDgzWkFqS19ueThLcmRtcXFWZnhGYTVnTzhnWHVfTUtCX1l0a25yTGhxWXRCc3pDdFQ0LWk1RDlnX2sxdTBfNVdyZWw0dXFzRWQtNm1NTm9KVFBZNmNXWk1HWW1EbVdqMEcwQi0zTk93ZGxqY2d6OXBtUzg2cS1qNzR2NGRGbHJqWXNFU0txUnpGdnI1M1ZudUtLVHVsbzlHNzBrRFViQWtsYVhhb1hidEdTSmg1ckhFYTlOTklETVUzRDNZYVVoRW1RVHBLMjY4R0hXd0k5UdIB2gFBVV95cUxQdnlvY3U2MkxfUVJVWHBrYk5RYnFfYXNtRHE0RUk0OVhkUUVwdDVBelBHbUhacXdCYzlKQ2FUUEJ2WUgteFZjZnJfZkdRb0VhV2cwM09aRUJOdUJxY25fQTFpdTN3MmZWbzhVcHV0dkhodk9PbENzMk9ZeVR0bnc3YXhxVXVCZlp6eFR5NzRCLUZ0TVlRRE1kbUlvR1g5LVBQRU9TdXoxSjV1TVNsclhNNldSZE8zVC1ERk8zNTJCSGd4al9JZ0pQOHdmZDlkSkJqYXBMX3Y0aGw0dw?oc=5"
+ },
+ {
+  "fecha": "2026-12-15",
+  "medio": "El Nuevo Digital Murcia",
+  "titular": "Las gasolineras de la Región mantienen la tendencia de bajadas de precio",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc2w0NXNaeTdURm5CRWZwRUhXXzhWN3l2VFBKOGxHcXlmT3RxOThaUU14NXl1VGFaUmN6ZlBJZjZva2xjTjNIcWR3NG9CS2Q0Q0FzTE1Ebm52R2FRU2trY0QwQUVUNWxscEczWkRrOHE4MDlRbWhFWWFFRnhtRmNjS0ZWLWJrS1R1bG1ULUt5X3E4ZXU0cUlYemNnd1pHUjducG50ME04XzA?oc=5"
+ },
+ {
+  "fecha": "2026-12-15",
+  "medio": "Cadena SER",
+  "titular": "La bajada del precio de los carburantes alivia la inflación en noviembre en Castellón tras meses de subida",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRFRaX2M1RGRZQ01FbHZOcUtnLTZoaklrWTdMY09rNnU4T01ibUZ0V3pFN0dybHZraERXaUU2VVZSWGNhVHpFVzJhUUxtSkVmSDg3S3ZUZkdRR2VXOS1YWTM0a0VkT1lMYUFob3JRRlhHaUxhZXI2YU5qR0RCZ1djZXQ3MkhHR2R1SDdlV00zdzVlZmk3elpSV2lyRHVKN1EzeEczNXFHY1dhbG9iMV9qckNpSWJqYVlzZmpZYVhIazlKb2tpa1Ryc2hPbURvM0RjZEdLNVZjZUUzX2NvZk1DUmI5SUxBeThlZU9NenAxbVgwX2JNUER4SjZTTHczbW1IcXVzV0lKRU3SAZwCQVVfeXFMT2t5Tl9LN3kyZFVfbFYzb3F6TmxMWjlsTGdqalNPMlM5NnBXdmN4bGhDclhhVy1FSjAxN1U5a3RpSlBxQnltQ1dqODZiOHRENVhyZDNXaFBZdzRlVF95cXowYWE2WHNQMkFOWlNQZHdyMXlNUDVfNlJqaDh5dUNrdm1QSDVqTVJ5a0dtZ2JkT3RMQXpDNnhrMWNaeVRScG0zNXAtd1VrOVpSZXBMNF9JUnR5ZnNSdEFMdmxFcm5fRlRTQzdyR2Q3SVFXMURaRDBLaWctbnJ1a3ZralRFd1p0bXZMNDlVUnJoS0Izd3doWjdXZFQzalBTd0xWbXlSX1hxTXRhX0tMUV90eGViVFZfVGQwNS1CV3dIYlVsdno?oc=5"
  },
  {
   "fecha": "2026-12-15",
@@ -15,30 +36,9 @@
  },
  {
   "fecha": "2026-12-15",
-  "medio": "El Periódico",
-  "titular": "Competencia se moviliza para reforzar el control sobre eléctricas y petroleras para vigilar las subidas de precios",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa0k5bHQ5YUhlUVduaTRaOVdLOXJ5WUZKbkdaWUd5elNEdmVSQ2RaQmFUejE4eTBRZVVIelN0WFBoLWNDLWRIRzlPVFVQZ0syN0VUckg5bHBDVDRkSUNJSVFJMTlMZUFFamljaGt3RmR5d3YwMU1zaU1JR3Y1SlVibjVYNnE2OVYzRTltMEVETWRGaG5OQ0pzcmhjd21tb3g4akUyOWdUZjN1QmvSAasBQVVfeXFMTUtrNjh3VTg3MDdnZmNRMTJzb0pWNmczUFFuS3N2UnAtbGFhQ1N0aGNKWUtjZm9OUzV1b21Rc3FXd0lpX3pRczE3Nmg4U3lqRTFYM0tuQlloLUdmTFdHbmZZdm41WDhqMGF0Rm0wZ241dTRvbXNQeFdSWVlXLTZwaTZmR2ZMM0lDN2tHZ2xqMW1XcWNUWDYxbkN4d2xsa2JkZDFPR19weEhXX1o0?oc=5"
- },
- {
-  "fecha": "2026-12-15",
   "medio": "Cadena SER",
   "titular": "La bajada de precio de los carburantes modera la inflación al 4% en noviembre",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX2R0d3ZiUVFGWUMzZ3NPQUUyYkdVOGxDV0Z3cTYtQ0hsOVNvamhSN1RSSUc3dFFnYjBDaGltNEdsczlaTGkzX19EcnJFYXNZY296OXBFS0VtWnozVWZFU3gxcGpBSEdjc2QzS2VIZW5ueXl0X0NSRW9wRzdGV2lEV0l3dUFJeDBkRjFmbDN2c2RGc1lzd3MyUWpaS3ZEdUpFNnBuZF9IOWc4eW9TREdGVF9ySFRsdlNxdnZqcjRxdy1lSHktRXl0R3dR0gHeAUFVX3lxTE5DVXQ1UkhDamRCR3Q5ZkN1MnRyaDhOeWZnLWd2Z1BXdUpRN0Joa1lDYW1kTF94eEJLb0hIZlFKb3U2NjktNDc0WVdZdmh6Zng3dUxOUE1pRFBnWnBPNGZwdzl1MnNMRlNwNHJKWjVqN3pDOXFnOVJQMGRSdFRtNUtrN3NfcXhEVFUtQmtIbWJkRWJuUTNzS2lieVA0SkJKdEEwS0hQcjUtY3pORFBvRHp1N081TEhfeXAyUHBMa1BJR3ZTZE9mdUlpOW1Tek16bG0zR3BtUXF2Q3BGN1hVdw?oc=5"
- },
- {
-  "fecha": "2026-12-15",
-  "medio": "Economía Digital",
-  "titular": "El frenazo en el precio de los carburantes rebaja la inflación al 4% en noviembre",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2tDWEIwT1RjLWV3YTdtcjQ1c2hZZEVXX1VDVkZlV1RZM0ZhQnBRNnhiNFJvVVpVVHBTWmo0Ullpc3Y1cjRZWVNoSVZfbS1fRVc1YjBRaTA5MGEtdjJUMG4wLTVhVzUwWVBDQ2pnTDJhWnp0anhKX3JEMjBsU1NXdldHTnoySFdyRDBaRzlZZlM1c2lBcGprOThxbFoyTlhhalHSAacBQVVfeXFMTWdsQlR0RjVzVzZOeXdud2tVVkw4bUhYTnB4X3dmU25LR0YxSWtoRXcwQ2huX3A3V3BJNkNwWHhGbE81SDFNR0xvWWhKWUxVSnY4eEVOQnUtRUI4bkhROGVIemtrUDU5YTlyVV9WZFFNMmNCVng5ZHpWbWtyR1oxQWd2b2FlSEtLQWhoaUFSOTR1bWZvQzdyMlVpc2tWUVVvYTJDVzQyRms?oc=5"
- },
- {
-  "fecha": "2026-12-14",
-  "medio": "Motor EL PAÍS",
-  "titular": "Cuenta atrás para la gasolina y el diésel: el precio de los carburantes podría dispararse este día",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY05WYWRXdGpaOWV4c3FMcU1hMERhN0dhdWszdzBobWtDeUZmSUNQT0VyMDl0eHVpcUdUX1U0ZG12WENyOVYtUlp4dzc5ODYwajFXSVVZVmV1eERNeGNWR2ZwMHZXMFQ2aTVITmtZQWtRYlhrR0NQekN6c2RSVkVXNmFWa3FaS3YxNzRaV1pMN1ZTSXVxY0dHZDdWLVhJOU5IREZDTjhOTnpHMW9zcEFPel9mZVJYMG0zdFdST25ubWlZZ0ZsM2M1eEtKTngyRmVBR2w40gHYAUFVX3lxTE5vNm1faElsSldGb2l6WVQtM1A1OUg3YUtBd1JXaXpuMW1KRmJaRzZtcVRYRkFXd3BKZUVod2ZNUE5lNDVSVGY5LUpEUng5Q1dPaFU5ZVlGbFZacmZNd1NCaWVYY0kwbmp0Qm1Xd2tJUTMzRi1MVG9OUkVEQ3FscDNtajBYN3hONW05al8tVW11MW83OEQ5ejIzcmRmM3d3ZkVhZmlMMkU3NDFPb3R1bW10MmdNVlQ4ZzlOWEZjRlM4WHlpdktqYmhWTm9RV2hqOG1IVDF3OUNuRg?oc=5"
  }
 ]
