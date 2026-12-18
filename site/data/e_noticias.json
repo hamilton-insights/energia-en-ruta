@@ -1,5 +1,26 @@
 [
  {
+  "fecha": "2026-12-18",
+  "medio": "Motorpasión",
+  "titular": "Coches de combustión frente a coches eléctricos: la ciencia ya zanjó el debate sobre la eficiencia hace 200 años",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM042dVBKNWZBV3VsYmVSMzBOOWFsUmZ1RE5jVDhSaGhrRDBDcWdpdElaTXRTTFpvenhxNHItM1B2VVpHb0YwS1ZOTV9vdEptTXJYS1BSOW12UHhWZnlEaFFBcGp1ZVFfaWtUWTdrUC1Kbzc3TklzcUFldTlRcVBjWWpZZVpYSXpXa3BGeUY2ZUswUWQwT0VLd0xqTGdzZktRSlhncVQ2WFdaUXZ6VEw5bDZqbUlMY1RHQy1vSW5heTVqNVV3OGVBWExGRlZrVjhyaXIyOEtxUlJydw?oc=5"
+ },
+ {
+  "fecha": "2026-12-18",
+  "medio": "La Voz de Galicia",
+  "titular": "El coche eléctrico se implanta antes en los pueblos gallegos que en las ciudades",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbEwxLVFZSjdla2szN2wyaHBoMl9neTBpRk8wcnNoNmUtbTJaN2ZCZV9tYWlVUU1DamlWMnQ1Tm5JdjA0MFc2VXlIOHpMUWt2RGZVWDhfaXE3ZTlUUWw2S0VnNnhXYWxKN29jS0pxbUNJeXk3Rk5SUkg3ajVYTmgyZC1QLThGSDFyc3BxNjlpODMzZTlHdUtkOHRrUkZqNzRQNTZzZVIxVC0yMHpaVlExTVVld3BCNEQ0U19xc1NlWVZ4eDRNUi1YcWQ1dTVZUQ?oc=5"
+ },
+ {
+  "fecha": "2026-12-18",
+  "medio": "Motor16",
+  "titular": "Japón prepara un impuesto a los coches eléctricos e híbridos y da la vuelta a su fiscalidad favorable",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT0JXejZDQWJ5cTVmal84UXltZlpGQ0YxOXlIbFhObW1KZmN6UFZPU2FVQnZGTDZWbkQ0ald3dTQzRmE0WEVSZVE2WERBODI4SVBZRUw3RUxOamplb25RZXNETEt3X2QwMmkxZE9fVHJTYlE0Tlp1dWVpcFQwX2JtZk9FYkk?oc=5"
+ },
+ {
   "fecha": "2026-12-17",
   "medio": "Diario de Ibiza",
   "titular": "Ibiza refuerza su red de recarga de coches eléctricos: estos son los 20 puntos municipales",
@@ -8,37 +29,16 @@
  },
  {
   "fecha": "2026-12-17",
+  "medio": "El Periódico",
+  "titular": "¿Qué coche eléctrico comprar en 2027? Guía para elegir según autonomía, precio y tiempo de recarga",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVjB1UV92SmtTM1lNZlhNVDBVNEEzUmFiaERzZHNTaURIQzV1dUFDM3lRdkwwc0ZKWUUwQnVUVjJSbmF1bWQzNzlEYXk1aU5RZXR3b0U1VVpkbElIZzlsXzdMRmJ3T1hXbWVUbFAtZE10UEMzUDVKdnZJeXJLSXZQT0pqd2pqZUJWVFVpemY1Q003d21XV2xhenZtSdIBmwFBVV95cUxNMGdxcGlnTHVFYjZGYlAyR29jYVBUM0R4Rkw5aUNfcFZVWVdmRHBnT3dKQm1pUzRPdUllcm5STWw5bmJtTWQ3dTVzSnE4YnVVVmZUMVBIYi1TeUtOdUdxWUFNbm1QWEFOOVBfZEh0bkRiMERGLUM0RFl3RS11WTFkc0hhYjFuSWVlMkIxSjE1NXpubWUwQ2tQNUluaw?oc=5"
+ },
+ {
+  "fecha": "2026-12-17",
   "medio": "Expansión",
   "titular": "El motor naufraga en Bolsa por el freno al coche eléctrico",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlNJb1BQZDVRNWw2S2tuY0RaWC1ERHFnXzRablNyNUtGRmNWaXlWeDF2bFctek5OZWJiWkQyS2c0R184V2V6LVBkMjBCUldnOHB1dnhjX0t0WEhRMS1MN1N4aTN2YllZWjZFQ2dwSFRIcHVaT0xDSDNOUVh1UzdDX3RWMmFVVHByOVpYZ2dGR25NME1uaVV3VGw0dWU4bjRs0gGgAUFVX3lxTE5wc2FuNGkxNTZLUENJbXJDS3ozMGI4YjVxTUJMSklnNW51aDVIbHZQSmJjcWJGWkZXNTFwbUNiWFUwQ1ZJaHdTZ2ZrZjdOaFJoYUg3cGNXdlZCejM5OFJTcmFOU3FFNkpPZVhUaVRSOTRLNHo0WnRCaWoxZmx5dFZ5dE82QXMzNkNhN3JyVGNYRkdWRmxhdllhdGFvUExsRGg?oc=5"
- },
- {
-  "fecha": "2026-12-17",
-  "medio": "Somos Eléctricos",
-  "titular": "Los coches eléctricos ya superan a los gasolina y diésel juntos en España y Tesla arrasa en diciembre",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObnAtcWVqbkJZNzgxZlJaTklYZVhJZHUzem1rQV96SGpzQ2JqYnRVZE5VLU4wTHp3eDZXQVlzOHc3LUh6bHVhNWxrZW9IaGk2X1F6bDhNWVdKcVItSUQ4SVVXNHgzU0RfNnFYV2piMjYzbzVVYmlJRmQ1b2dBdExGRUV0RFhVc0x5WWRDMXBzR3M2Y0dkVHV6enF6UnN6eWQzdXVVM3loaVFHYWEwLV83UnhtZGNST2c3WWhzTU12UkNMcEs0WlVoNlpRT09HVUdhbW5kU0YwMm9jaUhRMXpQblVKTC1lcG9tWGc?oc=5"
- },
- {
-  "fecha": "2026-12-17",
-  "medio": "Expansión",
-  "titular": "Volvo apunta a 17.000 ventas en España por el 'boom' del coche eléctrico",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzdwYW1oTkFlblNuMENTQ21QRWQwaUx3U2JFYk53cG9HNWk3OUFOQ3l4YkdCWnk0clcxZTJyUGRuajFNY0hhTzVlaDI5bHpNZTlrdkQzMjdhNFB3Z3pBN1RtMjVkdzlZU29ORk9QSC1USDNOMkFoT3lKMXJrX3ZlYW9jdHEzS1RVd25mWXpkLTZIWXZxam0zQ2xKcEdPcVg2SHdwcFFlNWpwbDdRQXZOatIBsAFBVV95cUxQLV9NMGxNVzl0T0hBMFZ2RjllVm9HLTBDTWRhb2hHUkVjSS1vOURrNmUzS1YwSERXbEdFTnItbnA3UFFYUm5CMnZHNFc5TWIyS1JPZjhNNy15ZDRJNkNUZFFlUTF6bnRiUnlGRkotSzRNZFU4YlpEbmx4TjdoazNPWFhQdkZ3RjV4WGJMT3VxcHNZSmpQN2tYZTh3NGhyWTFnVzV4UXdmM1hJZllOU1Q2Rg?oc=5"
- },
- {
-  "fecha": "2026-12-17",
-  "medio": "Motor16",
-  "titular": "Autonomía coche eléctrico frío: algunos no llegan a la mitad a -7ºC y encarecen la recarga",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ0lRazBJdVlNZ3NiVjJDX0UtVTFVeTRfQUU2ZHdIam44cjhqYkFGOTBBWFI1QU9xMllfck5uTEEzZUphZEItT1hhMzhfYk5oMWl2OWNYcEFQSUtfblJ0M2xyRXU4LTFmYnZJQzNNMkxoUjdQVVR1YUxnWDNaSXNRT0RhTDJQVm9pRXhXXw?oc=5"
- },
- {
-  "fecha": "2026-12-17",
-  "medio": "Energy News",
-  "titular": "Reciclaje de baterías de coches eléctricos: una tecnología de Eurecat recupera más del 90% de su energía",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NNDR4UjNtTEROWlRCbkRvUWQ1elVIeEY0UmpwSE9NUmsxcktHM00yb2tTSEw1ejE0SHJYbExYNTkwemItVmxPaDRhVE5BWm5pWVhtdE85RDdkTGU2QllSd3RxTUdpT1N2aExuSlBDM1E3WGhNUXRIX041bw?oc=5"
  }
 ]
