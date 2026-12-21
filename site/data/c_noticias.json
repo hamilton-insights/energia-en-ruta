@@ -1,5 +1,19 @@
 [
  {
+  "fecha": "2026-12-21",
+  "medio": "Infobae",
+  "titular": "Cuál es el precio de la gasolina este 21 de diciembre en Madrid, Barcelona y otras ciudades",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOTdHbDhiTUMyQ2ZDTmhWaTN6UllNNHhNYXJxTW5id1Nib0RPUHNDX25xTWxGZzluSDZCeGFJSUplcTZTd3doM0ZwREV1QTgwdVpyNWhaeXFJcUpWcDg4M2lYWkNmRWxtNWszZFlIbURJaDN1eHQzd0gtUmt3bHV0V2NsMk5UWGZ3QlBJQjBvTFdiSnNSU0Z4R2xxWlNaY3lGdEdTRUZETENvSktUVERzT0daUk1ybDhrNDFrdWpPV3kyRFk4bFR1LTBLQ3hkZ9IB6AFBVV95cUxPRXFfY2M4Rkl3SkV1bXoyYTlyVkFZRnpDTllwTEdnX2tLenNxRVJyWmdNd0w5WEYxNGRhWXFVMzVZTWsyR0JvbE54UTdHMm9LWnYwQlFxZTI1djhIWTBMXzlmN0F4S2FHcm44NldkUFFUWm9qdG9NTUlQVWN1aDlsUmdRMzdmZjRZVExfQ05pYTctTmJ2b29HdlpYcUIyclozbUprcF9pRFllSGNJSjVNN0ctU2NSOEFsZ0lUYUdhaEVQNVAwcVZrb0hrOHdhbkNCR20zWnJaZXNROG1Wc2RXRUloa0FzUXhf?oc=5"
+ },
+ {
+  "fecha": "2026-12-21",
+  "medio": "Vozpopuli",
+  "titular": "¿Cuánto cuesta llenar el depósito hoy, lunes 21 de diciembre? La gasolina sube a 1,465 euros el litro y el diésel sube a 1,641",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUzFMRHJCOGltdm9xZVpNQlJPVTY4djVka25rd1ZJS2Z0Zm4zTkVhWHJyb0lodlcxdmxmWmZqUHIzOWlvbEc4UEUtWXBCaU9hMkZMYVhaREdOU1BYRGhrejg2bDZKQ1hEcnZWbktYN2ZrVGRjYWgtOHVyaVV4a0Njd3NMQV9IRUVQanpTcldpUlBpMUstd3hkMzA1YkUtd2oxajBPZEkxNVdUZ1VNb1I0d2J6ekRvR0o0UElzYnNDY182WFJ3R1VhUGJkNk52NmVpZFFfM0xkZFVJQ2szajhYamxtTFE3UGE3SXNObXFPVVp4anVfZGpXbnhUSy1TQdIBgwJBVV95cUxQYzJSRXY5VWRRVl81dlFMa0tKdEJ2V2tQOU1sQ0lIUlZBVjVSYjFPTlNaOXAya2l2ZlR1dmpZdGFpNk5zLVhILUtpdVhKeHRMb3U5NUhqZTEtUk9oOHhtZzBIdzFDR2V0ODUwWXNnWHd1NjVVeHQxR09WQTFobjdiRi1ZQlVqU2dXY1FEN3gzcHBQeTlIeUprN3NzLVBDaF9TbFZieEd2YlBVdkJtVHJOME5nQ2J4QkZMR2ZaeThWMkVwblNpRVIyaGtReTU5NUQ0RUJ0OFV5dkQ5T1NweFp3R1A0VVpGQkMtamFUUkxPREs4R0wxd1h0V2t6MEFabFR2STNr?oc=5"
+ },
+ {
   "fecha": "2026-12-20",
   "medio": "Vozpopuli",
   "titular": "Precio de la gasolina y el diésel hoy, domingo 20 de diciembre: la gasolina se mantiene en 1,433 euros y el diésel baja a 1,607",
@@ -7,11 +21,11 @@
   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZHhfNzZzWWxjSTlzbVlFQ2gxeFRwYTZEWlB1cjdXcjJQZ0JtcE05QmxoaWJoZFNrTGhmQzNFZ3MxX0FnUXE5TVBWZDdxTDVRMWs3TnRYSEgwMndnYVRkbndwQlBMMzlRb0xrVURrOHdMdUFfVXAySndPMTFWZUVlOVBxS0pwdEYxTDNBYnBjMVRSNmxuVXlaTUxwRmF1eVg4bkwyeVVWZWFqVXhLLTJVeWJ4TmNobGo5YUlTUXVKX0JHcWpCTXdJWF9NV0pnQVI2ampCZ0d5TjhwSlJIZjV2NUJESjBzOWRucFRyM0FYbGRRNTc2NlFGT0I4aExfWE8x0gGGAkFVX3lxTFBJVE1rNlVGdFR2MnJHd18tN1FWcFEzSzhGVHItb1U5Nm9kSmpCYUpDS2tOYllCREx1WHpSZmtFNTlYbjF3Q1ZlY3FMT3JpMFNwd0hiZWFubEdqNkFudjBzNF9JTkc3WDRFekdrZExjYnNIZmRucEE2VnJ3cUJzSzdBNU5uSTVRQzBNeGtQcmxTbzlsQXp2N1JpazByOFEwREl5dVNnZHE2OTFWMnJoeXZQSEtwX3Mwa1UzSUJ6RGdoNUxuTGVLT3phOGZXejgzMEhkUF9SdUd3X3BRM1c2RU5vVUtPSjY1ajJUT2FtLUpmaEg0UmRiTW15YkVMTUV1Z0pqTzVmT3c?oc=5"
  },
  {
-  "fecha": "2026-12-20",
-  "medio": "Teneriffa News",
-  "titular": "El diésel en Canarias, más barato que en cualquier momento desde septiembre",
+  "fecha": "2026-12-19",
+  "medio": "Ultima Hora",
+  "titular": "Precio de la gasolina y el diésel hoy: consulta aquí las gasolineras más baratas de Mallorca",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbGVlb1k2T3hhWnpqTU05TThfdmlBWGhqczZjeUVhUkVhVDlLV3oySFNqV1lfSzhpd3REN0JzS0dFcDNlQldmVFd1S2FlRGxTbVdPdkVRUlkyRUUxd1dBM3BSQmw4LXNDRG9CRzNUSk1Oc2w4TE8xMVp2cmZVemZMdnlmNDd1Q3JFOWs0aVUwMXN0ZDkzM1lJbzZneWdnSTdzZ094SHRVRXJLaW9IeWxYWGxnTDMzRGsyZ0U2R3lkQ2RTbnBZNjFJeEtldUw4TzlVODNMS0dxeUxJYzBj?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYjNURGJSdG41bVBKcXFIaFFfbXd2QjFYQzlkbEJHbV9xVDk4d1ZXbGpoRWNOTTFPSDJLWkFpNGxLdUZqNjlSc2tGakRzUFlEcVB0MjhjQkhjd01YdVo2M0Y3WXRjUjlJeEl1ZUptWjhabFk0NEc3SkpPcmVRQlQtXzFHZzhTNEkxUkFOVDJuU2dXV2FRd0xCb1RnVE9sR1lkcDZvUjVoaWxLVThBWk5FaFF0d1F5VF9oUkJIRjFKM29icEwyczFjUFV2cktWVE0xSGQybGdhUlN2Z9IB2gFBVV95cUxQV21jcTRNVGI5V21yV1MtNUpHS1RjdkxZeXJXN0hBRGI4d0NmcC1weGZOU3dMUkRHakdocFNiNFNSVUEtNTNyR0RkMHR0TWJDbXAxWGZKZ0V2TjNocldxdVVFOEtnYjQtOUFPRnBtYmJhSjhiMW04R3BWay1sYzJuRldBZ0hVRGNNa19adVNiNXYwWWdDYmliNnF5MlFzTHh3Z3RKTk1nMlR0QTN6QTdEUHBQMnpTLXFFLVRraGV0UV92U0J0ZDlmS1pHbVJYc3lfLTZYWURkYm5UUQ?oc=5"
  },
  {
   "fecha": "2026-12-19",
@@ -26,19 +40,5 @@
   "titular": "El Gobierno en funciones tiene en mente eliminar la rebaja fiscal al precio de la gasolina, pero mantener la del diésel",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb1Fadmo2MmJJNlc1SFpFSzFHdDVKaHU5eDFZaS1KanIwbjVKUW9hSHg1akFkTWVDbmdrbDZoYzFtbHdzdGdLak1sUnhfTTRsM0dRUlQxbl80aTdLdHNFbEhUQ2gzRTJVekRZMkZTOF8tb3hxUUhaOWJ5MGEteWJfV0pOX1hzSVlwa1RqSWVJT2RXNEVIM1ZNOTRQaS15TVR4LVBnbnV1TXJiR3pnNHpmOTlEb2Jfdkt0bnNEOUpFQnlXZ1hWQUNFX3g0eldpZWdCbko2ZjVfcmFvT044NTNxZVlOSXhoUXF1SHFaRXd2UUY1NjBsWVp30gGLAkFVX3lxTE1FbFFvaGhVdXI2dGtxZ3ppd1hON09oNEF0VTI0X2xaTi13dVVZcEJXSzNXWWxlVk5tRHFVQklOZWtLbFJSNG9mVFAyaXVENEZaQy1IdUJjVGNRLW1KLS1oZEwyZTZtUk9zNHRDVThUUVFPMWNQR0NHNmhCTUY1RkxHa0Y0UFNBbXdlWXNqZ1lzQWNFcnRxTkJmN3VPOEIxZU9KSkxtTVpHWG9sdjVUV0U3bXRHUXVuenFZNFAzY0ZhbDBHQnpCcjg1N05QRG4ydFdaU0s1ZVVvcWpVcDlZZmhWV014Tnk1bi1GVWdoUk8xUDIwMV9Pc3NKTjJIN1dZeVNpRzZ0ZXJVbjlCSQ?oc=5"
- },
- {
-  "fecha": "2026-12-19",
-  "medio": "El Pespunte",
-  "titular": "¿Cuánto cuesta la gasolina hoy, sábado 19 de diciembre? El precio del litro y del diésel en España",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN1JTUmVDMlBjeXdjWWc2N2M5ZGlYd1pjUnR0Y0FkM0xNS3VzRmdZdzZQeEZyUEhac21nbTZrLTJtMEV0dmdNVUJZV0tKU3ltTWRVcVl3U2d1SHdDMFVWeWVIbHN5d2tjb3pEZGM1dGR3SXM5YnJ6WGJBbDFYd2F2Mkd3b19iNDJ6a0JYRW9ZcG5ZWlcxdkF3OW41OWE2UGF6SExidnJrTXN3U252LTV5b3UxNHBpU3JNS2t1X3BKSEd3UWZDdkQ5NU4yQ3JJazVjenM2VA?oc=5"
- },
- {
-  "fecha": "2026-12-19",
-  "medio": "Motor16",
-  "titular": "Descuento carburantes 2027: los 20 céntimos por litro caducan el 31 de diciembre y el Gobierno no confirma la prórroga",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPelZMOGFYc2JONUtEMUZVcDZIbm5HdDRudVZmSTRUdjByR3h0YWN2dWNjMngxV1h2WGE0VHFyQ3pPRUw4bVpmVkFndWZLakJ1ZmdkY1FmNk1MbnNMbE9fOUx5eXljd3VEZGJVY2Nyc29CaTBpUU9aTW95ZmFHR0RTdXlMc0JVdw?oc=5"
  }
 ]
