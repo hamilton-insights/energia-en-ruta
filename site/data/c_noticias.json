@@ -1,6 +1,20 @@
 [
  {
   "fecha": "2026-12-21",
+  "medio": "Autopista",
+  "titular": "La gasolina y el diésel podrían tener precios y descuentos diferentes en 2027",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcllrdDV4eDlPN0J3WDMtdnJvWXEwYUR6VG9oQW0yU202Wkt2RkpmWk1hZ21nRFZLSGdveGRuSGFEamFVXzJaME5VcFpaY1FaVmpWNF9QcnhqTDYzQmxrZnlaZHRaOXZlSzM5dWhnZ2NvVUlTVkczd1ZFZS10LV9tUElRRG44czBIOXBxcWdyWnYyeGQwei1idFR2VHNaMWVUNDIwbkF1U0QzeWc0Z29xbEtNUmlVenB0RloyMFIyY2jSAcYBQVVfeXFMT25TVENRTGZ1ZjVrak1kcTh4ZWQ1SU1VeGVSNU5LaE1mTzVHQ2FWZndGWnZtVkt6R2NWQUJYME4zT2hqVm43ZzVRRVNCSk0yUS1rZEJsdkVVSHBlWk1LNEdwLUpUS3VuU292Tms4cUhGQkdOMjgxSFFVWVBZMGhKWE5iYnNqNGFmQmtKMi1XRHFxZ3RGODRwRFNMcUcyXzdqekJoTDhPbEFVTnUzcGZ3akdIRnQ1RHZlSW9ob051UFdZNlJKOUVR?oc=5"
+ },
+ {
+  "fecha": "2026-12-21",
+  "medio": "Infomolina",
+  "titular": "Hasta 14,90 euros de diferencia al repostar en Molina",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uMGJ4M3BPOEFGbXZVc3EwUWFEOWdubUNrSDR4REl1U2ZkUGNBYXhZRHZVN1RKZXROT1ppWFU5SHExaGZCU1M0T3l3VnRWVU8zOV9hR1NSZlJUSUVqNjRuZG1uSEpXUU9HYWMwM3liMUgxQWhPQjY0ZnZJdUc?oc=5"
+ },
+ {
+  "fecha": "2026-12-21",
   "medio": "Infobae",
   "titular": "Cuál es el precio de la gasolina este 21 de diciembre en Madrid, Barcelona y otras ciudades",
   "resumen": "",
@@ -8,37 +22,23 @@
  },
  {
   "fecha": "2026-12-21",
-  "medio": "Vozpopuli",
-  "titular": "¿Cuánto cuesta llenar el depósito hoy, lunes 21 de diciembre? La gasolina sube a 1,465 euros el litro y el diésel sube a 1,641",
+  "medio": "El Debate",
+  "titular": "El mapa de las gasolineras de cara a las vacaciones de Navidad: ¿dónde es más barato repostar?",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUzFMRHJCOGltdm9xZVpNQlJPVTY4djVka25rd1ZJS2Z0Zm4zTkVhWHJyb0lodlcxdmxmWmZqUHIzOWlvbEc4UEUtWXBCaU9hMkZMYVhaREdOU1BYRGhrejg2bDZKQ1hEcnZWbktYN2ZrVGRjYWgtOHVyaVV4a0Njd3NMQV9IRUVQanpTcldpUlBpMUstd3hkMzA1YkUtd2oxajBPZEkxNVdUZ1VNb1I0d2J6ekRvR0o0UElzYnNDY182WFJ3R1VhUGJkNk52NmVpZFFfM0xkZFVJQ2szajhYamxtTFE3UGE3SXNObXFPVVp4anVfZGpXbnhUSy1TQdIBgwJBVV95cUxQYzJSRXY5VWRRVl81dlFMa0tKdEJ2V2tQOU1sQ0lIUlZBVjVSYjFPTlNaOXAya2l2ZlR1dmpZdGFpNk5zLVhILUtpdVhKeHRMb3U5NUhqZTEtUk9oOHhtZzBIdzFDR2V0ODUwWXNnWHd1NjVVeHQxR09WQTFobjdiRi1ZQlVqU2dXY1FEN3gzcHBQeTlIeUprN3NzLVBDaF9TbFZieEd2YlBVdkJtVHJOME5nQ2J4QkZMR2ZaeThWMkVwblNpRVIyaGtReTU5NUQ0RUJ0OFV5dkQ5T1NweFp3R1A0VVpGQkMtamFUUkxPREs4R0wxd1h0V2t6MEFabFR2STNr?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS2IxcUJaelJESVlaR2FoeWh1X0lVSm9xcFM4eTVJQlpfTGNvaFF5SWNkTWpDcEs4TEQyanVpUzg1ejlfUl9yR1NWMVZkYlB5a3NZOFRMekdlYWJfUm1Gb2x2aWVQTXBsSWFMVVAyeDVYN2wyMTUxZjB3Tm5US29vVEdHalNISnkxV3hxdGJrMk5lXzBpUU5SRFlyWXV4cFNCYVZNQjRGN0owV2FXcDdiTG1zZlIzNUlHbHfSAb8BQVVfeXFMUERPZUdFWDU1WFZ5RDZFUzZlU3NYdEg5WkVrcVUzSURBWE0yQVR2YmxJcUxIcVJqaUpBeGU2UnpNQlFNMUd0ZnRKV1NMY2lJWjZGcVpHREg0TmRqSXp6MUdDS2dZYkFPcVBNZUYxZjNUcTdIVUZEYlRya2QtcFlfVHEtSTVyVnF6WGpRSFZSREI0ZUlPLXlKazhSY090Qk9uYjVTc1BvamJFOW0xcVZkYmFmOF9NWEFnTDBXRjdobzg?oc=5"
  },
  {
-  "fecha": "2026-12-20",
-  "medio": "Vozpopuli",
-  "titular": "Precio de la gasolina y el diésel hoy, domingo 20 de diciembre: la gasolina se mantiene en 1,433 euros y el diésel baja a 1,607",
+  "fecha": "2026-12-21",
+  "medio": "ABC",
+  "titular": "Así quedan los precios y descuentos del diésel y la gasolina tras prorrogar el Gobierno las ayudas",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZHhfNzZzWWxjSTlzbVlFQ2gxeFRwYTZEWlB1cjdXcjJQZ0JtcE05QmxoaWJoZFNrTGhmQzNFZ3MxX0FnUXE5TVBWZDdxTDVRMWs3TnRYSEgwMndnYVRkbndwQlBMMzlRb0xrVURrOHdMdUFfVXAySndPMTFWZUVlOVBxS0pwdEYxTDNBYnBjMVRSNmxuVXlaTUxwRmF1eVg4bkwyeVVWZWFqVXhLLTJVeWJ4TmNobGo5YUlTUXVKX0JHcWpCTXdJWF9NV0pnQVI2ampCZ0d5TjhwSlJIZjV2NUJESjBzOWRucFRyM0FYbGRRNTc2NlFGT0I4aExfWE8x0gGGAkFVX3lxTFBJVE1rNlVGdFR2MnJHd18tN1FWcFEzSzhGVHItb1U5Nm9kSmpCYUpDS2tOYllCREx1WHpSZmtFNTlYbjF3Q1ZlY3FMT3JpMFNwd0hiZWFubEdqNkFudjBzNF9JTkc3WDRFekdrZExjYnNIZmRucEE2VnJ3cUJzSzdBNU5uSTVRQzBNeGtQcmxTbzlsQXp2N1JpazByOFEwREl5dVNnZHE2OTFWMnJoeXZQSEtwX3Mwa1UzSUJ6RGdoNUxuTGVLT3phOGZXejgzMEhkUF9SdUd3X3BRM1c2RU5vVUtPSjY1ajJUT2FtLUpmaEg0UmRiTW15YkVMTUV1Z0pqTzVmT3c?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb0N6OXJLZWhJWWFTbFZEcDNqNlFPU0Zob3ZQVjBjQ0pZYW1va3AtYjRpWXpyQjhib3BSNElzSTQxUk12RHh0QV9MVmN5RDlqVGlJUTZKX1dFVmVlTXYyN3FhQ2hycmx1WllkZXpBNUNVb3F0bDVxSV9IN2lKQkxkR0swVHotR212TTdWRGstZjI2dVBJSUVzQk45cmo0ZjdtSjVvbDdwM1VCUnViRE15VjVINEdUMVlGR1ZYNTNNby02aUZhZXJV0gHMAUFVX3lxTE4tNHY0TmFyQllxWWk5SWliY0JRUkRpcnNlbFpodWt0cTNJUDZsYWNzX2c5djA2aGR0cVFQdFpJR2hscndxR3UtRHFVYUdrVVFTLVVTbE1QYlEtaW1HT0dQa1JsazktWm5yRWlhT255Z1NHM2tFRnhrYzVVTU9EQnhOOTBmLW5zcnBkTGVQV3ptcGI4UzkteTZMVnhVZ1VfYjNXWk1QNjMzaGtKNlVJbHJ0RWsxeVdiQWNqUjEwQjBoZ2RYaEtsMjc3cGJSYw?oc=5"
  },
  {
-  "fecha": "2026-12-19",
-  "medio": "Ultima Hora",
-  "titular": "Precio de la gasolina y el diésel hoy: consulta aquí las gasolineras más baratas de Mallorca",
+  "fecha": "2026-12-21",
+  "medio": "Motorpoint",
+  "titular": "Cuánto cuesta llenar el depósito en Navidad 2026",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYjNURGJSdG41bVBKcXFIaFFfbXd2QjFYQzlkbEJHbV9xVDk4d1ZXbGpoRWNOTTFPSDJLWkFpNGxLdUZqNjlSc2tGakRzUFlEcVB0MjhjQkhjd01YdVo2M0Y3WXRjUjlJeEl1ZUptWjhabFk0NEc3SkpPcmVRQlQtXzFHZzhTNEkxUkFOVDJuU2dXV2FRd0xCb1RnVE9sR1lkcDZvUjVoaWxLVThBWk5FaFF0d1F5VF9oUkJIRjFKM29icEwyczFjUFV2cktWVE0xSGQybGdhUlN2Z9IB2gFBVV95cUxQV21jcTRNVGI5V21yV1MtNUpHS1RjdkxZeXJXN0hBRGI4d0NmcC1weGZOU3dMUkRHakdocFNiNFNSVUEtNTNyR0RkMHR0TWJDbXAxWGZKZ0V2TjNocldxdVVFOEtnYjQtOUFPRnBtYmJhSjhiMW04R3BWay1sYzJuRldBZ0hVRGNNa19adVNiNXYwWWdDYmliNnF5MlFzTHh3Z3RKTk1nMlR0QTN6QTdEUHBQMnpTLXFFLVRraGV0UV92U0J0ZDlmS1pHbVJYc3lfLTZYWURkYm5UUQ?oc=5"
- },
- {
-  "fecha": "2026-12-19",
-  "medio": "Mundo Petróleo",
-  "titular": "Gasolina y gasóleo prolongan su tendencia bajista a las puertas de la Navidad: análisis semanal carburantes 18 diciembre 2026",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMm5HR1Ixc1NBU2FRX2V1clFFbzc4Y2U4dGNYYkNiX3J2UDBzem91ZVo5bzVEQ3BYUHBfSERRRk41ZzlPQjlUTXdoY3NTVTZFVDZodndjVlBDemZIQ1ItbGVRWmo2NzNIelhDVDVoY1Z4Q1BwZUt2ZldJZGxsd2x0NE55OHEtMktEb21USnl0Vk9ybG54VFIzdS1PMTNKYktPakN5STJoUkRzTXRQSjlxSFQxUkRhT19PSVpHeF9zT0Q5dkRmVFdyaXoxanVUZE0tSXRRc2x3WEJIQV9qWUJkc3V4QVNZWkhWLXByajZyTVBpTGpZ?oc=5"
- },
- {
-  "fecha": "2026-12-19",
-  "medio": "La Razón",
-  "titular": "El Gobierno en funciones tiene en mente eliminar la rebaja fiscal al precio de la gasolina, pero mantener la del diésel",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb1Fadmo2MmJJNlc1SFpFSzFHdDVKaHU5eDFZaS1KanIwbjVKUW9hSHg1akFkTWVDbmdrbDZoYzFtbHdzdGdLak1sUnhfTTRsM0dRUlQxbl80aTdLdHNFbEhUQ2gzRTJVekRZMkZTOF8tb3hxUUhaOWJ5MGEteWJfV0pOX1hzSVlwa1RqSWVJT2RXNEVIM1ZNOTRQaS15TVR4LVBnbnV1TXJiR3pnNHpmOTlEb2Jfdkt0bnNEOUpFQnlXZ1hWQUNFX3g0eldpZWdCbko2ZjVfcmFvT044NTNxZVlOSXhoUXF1SHFaRXd2UUY1NjBsWVp30gGLAkFVX3lxTE1FbFFvaGhVdXI2dGtxZ3ppd1hON09oNEF0VTI0X2xaTi13dVVZcEJXSzNXWWxlVk5tRHFVQklOZWtLbFJSNG9mVFAyaXVENEZaQy1IdUJjVGNRLW1KLS1oZEwyZTZtUk9zNHRDVThUUVFPMWNQR0NHNmhCTUY1RkxHa0Y0UFNBbXdlWXNqZ1lzQWNFcnRxTkJmN3VPOEIxZU9KSkxtTVpHWG9sdjVUV0U3bXRHUXVuenFZNFAzY0ZhbDBHQnpCcjg1N05QRG4ydFdaU0s1ZVVvcWpVcDlZZmhWV014Tnk1bi1GVWdoUk8xUDIwMV9Pc3NKTjJIN1dZeVNpRzZ0ZXJVbjlCSQ?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HZDc4b1h3MWh1bV9nWnlVUUlKYWhlNEV3aTZWeFZnRy1KZ1oydGFfRzlrS1gwTE1aQmF3dFRrdXVlU2cwWTVBaWJQcEg0eEk5bHE5c3JCMnFwX1FOR0ZFSjdxdElnTTJfX3BqZ1ViTHE2S0ZjWkw4dg?oc=5"
  }
 ]
