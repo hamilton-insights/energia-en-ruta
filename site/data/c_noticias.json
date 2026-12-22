@@ -1,5 +1,19 @@
 [
  {
+  "fecha": "2026-12-22",
+  "medio": "Infobae",
+  "titular": "Precio de la gasolina hoy en España: las tarifas más altas y más bajas",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVdXQzlXRDloVGM3UVRzYURWb0V3eXJ1RTJ1Wk15UFN0d296TVk5dWUyTFprZll5SmhZMGI1ek9pMVMzbmloNUphZUFFZWdRZnU4RnhvMGFIZGRDUGlmWjQ1RTRZSnBtMlBnb09KSlFzd0ZnWmtWb2ROd0JjZERweHVFb3pGLV84UUlMVy1pcW5MdTdzaVF3RjZXZkhuVmNjZllIblNicEhJczQ0b3ZBbG9n0gHMAUFVX3lxTE5ZYkNHUmhkNXB5dmsxUDhQRXdSTjYtdU80bHdoekdtOF9WcXBibzVmaHFfSTJxQnFuT1A2X2h3cTNRWmtJbDE5UldNclRycml1UzBoNERDemREZ216ZVVnaGdidjlvcnJQTFVBWGZyX0k0cWwzd1ZsWURSWGk0VnhtRGlyVjQ1VXkwV0tJbHpFNWhKYVp0dzI4UXZnc0VCYXMwdTFqdFEzMnl2MjZ3Wkx5LVhRalFsTTBkLWxTX054SlRYOHE1V3lNanpnUw?oc=5"
+ },
+ {
+  "fecha": "2026-12-22",
+  "medio": "Demócrata",
+  "titular": "Precio de la gasolina hoy, martes 22 de diciembre: la gasolina 95 sube a 1,433 euros y el diésel baja a 1,605",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjOHRxeEZ0bnU4Z2RMTU9CSWUwVUdxLUF0WlpuaWhtdlRId19uS0JnYXVUTHRzU24ydnc0UHBGMnlHSmEya0Z3MUFXdWRET3p2VlpOTUpRYnN5OHYtemtGejdhRzRkRFVHR3g5RktnSGdTNXdpeS1JMi1WSXPSAYIBQVVfeXFMTkVPMUI0UGtDZjYzVGhUZDZPNkt2WDZ2TjY5cFAyZUtoZFpWYVhnUFB5Q0xFdVYybFFZeUZiUkJnbWdGY2JuSTU0Vl9PT1pFMVJ0b0FlT0N4V1h6WVp3WUdoMUp2VFQ3N3NRbm13Z0M2Y0pndS1hNGVxOENkeDY3UVB5Zw?oc=5"
+ },
+ {
   "fecha": "2026-12-21",
   "medio": "Autopista",
   "titular": "La gasolina y el diésel podrían tener precios y descuentos diferentes en 2027",
@@ -26,19 +40,5 @@
   "titular": "Cuál es el precio de la gasolina este 21 de diciembre en Madrid, Barcelona y otras ciudades",
   "resumen": "",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOTdHbDhiTUMyQ2ZDTmhWaTN6UllNNHhNYXJxTW5id1Nib0RPUHNDX25xTWxGZzluSDZCeGFJSUplcTZTd3doM0ZwREV1QTgwdVpyNWhaeXFJcUpWcDg4M2lYWkNmRWxtNWszZFlIbURJaDN1eHQzd0gtUmt3bHV0V2NsMk5UWGZ3QlBJQjBvTFdiSnNSU0Z4R2xxWlNaY3lGdEdTRUZETENvSktUVERzT0daUk1ybDhrNDFrdWpPV3kyRFk4bFR1LTBLQ3hkZ9IB6AFBVV95cUxPRXFfY2M4Rkl3SkV1bXoyYTlyVkFZRnpDTllwTEdnX2tLenNxRVJyWmdNd0w5WEYxNGRhWXFVMzVZTWsyR0JvbE54UTdHMm9LWnYwQlFxZTI1djhIWTBMXzlmN0F4S2FHcm44NldkUFFUWm9qdG9NTUlQVWN1aDlsUmdRMzdmZjRZVExfQ05pYTctTmJ2b29HdlpYcUIyclozbUprcF9pRFllSGNJSjVNN0ctU2NSOEFsZ0lUYUdhaEVQNVAwcVZrb0hrOHdhbkNCR20zWnJaZXNROG1Wc2RXRUloa0FzUXhf?oc=5"
- },
- {
-  "fecha": "2026-12-21",
-  "medio": "El Debate",
-  "titular": "El mapa de las gasolineras de cara a las vacaciones de Navidad: ¿dónde es más barato repostar?",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS2IxcUJaelJESVlaR2FoeWh1X0lVSm9xcFM4eTVJQlpfTGNvaFF5SWNkTWpDcEs4TEQyanVpUzg1ejlfUl9yR1NWMVZkYlB5a3NZOFRMekdlYWJfUm1Gb2x2aWVQTXBsSWFMVVAyeDVYN2wyMTUxZjB3Tm5US29vVEdHalNISnkxV3hxdGJrMk5lXzBpUU5SRFlyWXV4cFNCYVZNQjRGN0owV2FXcDdiTG1zZlIzNUlHbHfSAb8BQVVfeXFMUERPZUdFWDU1WFZ5RDZFUzZlU3NYdEg5WkVrcVUzSURBWE0yQVR2YmxJcUxIcVJqaUpBeGU2UnpNQlFNMUd0ZnRKV1NMY2lJWjZGcVpHREg0TmRqSXp6MUdDS2dZYkFPcVBNZUYxZjNUcTdIVUZEYlRya2QtcFlfVHEtSTVyVnF6WGpRSFZSREI0ZUlPLXlKazhSY090Qk9uYjVTc1BvamJFOW0xcVZkYmFmOF9NWEFnTDBXRjdobzg?oc=5"
- },
- {
-  "fecha": "2026-12-21",
-  "medio": "Motorpoint",
-  "titular": "Cuánto cuesta llenar el depósito en Navidad 2026",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HZDc4b1h3MWh1bV9nWnlVUUlKYWhlNEV3aTZWeFZnRy1KZ1oydGFfRzlrS1gwTE1aQmF3dFRrdXVlU2cwWTVBaWJQcEg0eEk5bHE5c3JCMnFwX1FOR0ZFSjdxdElnTTJfX3BqZ1ViTHE2S0ZjWkw4dg?oc=5"
  }
 ]
