@@ -1,5 +1,19 @@
 [
  {
+  "fecha": "2026-12-27",
+  "medio": "20 Minutos",
+  "titular": "Los coches eléctricos se convierten en los protagonistas del motor español en un 2026 marcado por la transición energética",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbFV6Y1FUdGVqaFlzZzNqbWdoRXp6emo0UHdfQzgtSk55R21DeFNPeFdaTTBxck5CaDVtV2NOXzhuNXVkRmt0OUlFQVZIU181cFJDNXd2UHdBUGYyYk9nQ1hKTG1FQ1N5dzhFRlpzazJPOERiNHVtT20wdXhURGJVdWF0ZDV0TEQtM05Yb3M2OFp6cFVXbERfVWh4TFFJRE83TjZDVm9aREdjQU5DejVwUVcxcnlyTnpyN2hpUmhfanFuOC1uVS1ucGd1VHlObTBMYThtSg?oc=5"
+ },
+ {
+  "fecha": "2026-12-27",
+  "medio": "MUNDIARIO",
+  "titular": "El coche eléctrico supera al de gasolina en Europa en 2026",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUnVxMHlGWmNGTTJNUWVxdFlxU1pZTkJpUkJUNG15SldyWExqM0NTS0E2ejZXQk51TDJtU1U3aTdmNkpVMjBJUE1HTjByUWxyMDBSWE9zZjVLeE1ndURUaXhQLVBETkFTaHQwYmF0dEUzemZDOXRtNUlGcGN0cV9hZWt4dnotLXJtY1c0RVp6S2haeVBBZjBPU3gwWU5RS0pHUVRVb0x0V0JvOVRTMVJ1LU5wdF83NFHSAbwBQVVfeXFMT0dLbU1VSnFFc3pHV1M3WHJzVlRxOVdXRE02TkxXdlQ1YV82ZGp4UDE5T05aRE1kZUdsOEwxWGVaZS10eHVIc3V0bjJqRFZpQjFHSEJ0ZFpNbDJZSnF2SU5iQ0tJNEJjT2JoMVFtUC1VNmdocjI0UWgyTUNia3dsdE9SZlNUTEEtSVZyNjQwYUF6QzVacFZEVmRBOG1iTlVKWGtmOFBxdlVrR1AwcTBnZ0R4d0U0ajAxM0FCM2s?oc=5"
+ },
+ {
   "fecha": "2026-12-26",
   "medio": "Motor EL PAÍS",
   "titular": "¿Por qué en otros países de Europa los coches eléctricos tienen esto y en España no?",
@@ -8,37 +22,23 @@
  },
  {
   "fecha": "2026-12-26",
-  "medio": "Diario de Avisos",
-  "titular": "El coche eléctrico toma carrerilla en las Islas y ya roza el 50% de las matriculaciones",
+  "medio": "Diari ARA",
+  "titular": "Cataluña se enchufa: cinco claves para entender cómo el coche eléctrico está transformando el país",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS1pSQUtMbG50a1Q1bGtRazhNZTNUUEZ4X3A5V3pyNDJQOXhYcDBXcmJGN2U4N0xDSk0wZVh3VzJlaWtoTTktblI0bnMwcDJUY0dwUVdjbHJTQU9wZl9ybzl2am5sMENnTjVNMUNYUWJQcGVUX3J1UWlYNTZ1Y3M2TjU4UVNnTTAyZ3ZBNWdOOGtVaDlMT3fSAZsBQVVfeXFMTVp6aWJuUHNlX25EYXg2eWJCNmhwTXUyWFZnMFEzZVo2YXRuVko5MXZmYndJSVFZVHVzN3Budi1pQ3JTZVFvMjRRVEdOc2UzMEpCbGZSZnlZaWY5LTIzYy14ZzU2TzFVU1JsanRvV2JHR01XRjczTDgzZ3hQWm4yR2hOQlVNR1ZHc2ZQTGlhU0NqcnVMV3doam14LVU?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3FfMTczZUJsWm5HOTJvWVNaQmh5ZllEOUdFSUFrbDNtbG5neGlMMzVzaERiV2YxZWVrbkQtVUZpcGVzSnVZdngyNzlYVnJlbkxISHVlbFlTSGVRcThveVo2RWxtNHduRkgwT1JTcXBUSDI5VEljeHRlejF1WTNpNnpBbXRXazZ4TkhkbG9sMHBoZkJBMEFhMTA3b2ZTUkNmcWt2TTFVRjRuWVpCQldOUDMydUFwNXZPZVE?oc=5"
+ },
+ {
+  "fecha": "2026-12-26",
+  "medio": "elDiario.es",
+  "titular": "La lista de espera del Plan Auto+ para coches eléctricos sigue creciendo: alcanza ya los 85 millones",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMURTMmtpSnB5eTFIYTFhcVo1UE02NmR1elJqVEpvSmtaTU9rQ2podVRmczQ4MXFzaHk4aFc2a3d5ZjRoS2dCWWU3WnA4YUhOYnZjOGxWNkViR21xVkdlVXVhcExCTms4TzhTUTBuRU9TV05NaGNVQ3AtazRpWWFKTHpNdlVjLUNxUWxYQzlOM1FtdEVGeFFNbEZhOElzRHZyRm5leFBKbDNCVy1waXpBRVhWOElMZUF3dGFXcnJlS0RsX3Z2U1VLaXZGZ2lwQVhp0gHWAUFVX3lxTE56NnNOMEtVdHFwRUQzakdma1lwelk0aGxyS1BZeUtmNC13cDBUVDhzUERocmtsdXRmb25LaS16b1EtVHBLZVJaWWFCUGRETEUwNnc0S0xwQlJVQzhGLWlpYlpBWldNN1c1WW84dFFqQzlLRmRPYkJjaHlDSWVpX3dINm1zMUNGY21CSEZTWmV5ZHFVRTN0MTc5VXdJQVRpMGRLQWthdFY2RU5XYzZ2RmVwblBHOWJwUThOS2hVdUt1d1djSHVWQ0YyMzAySDVzNHdOWkZ0VFE?oc=5"
  },
  {
   "fecha": "2026-12-26",
   "medio": "Motor16",
-  "titular": "Solo el 0,5% de las ayudas para coche eléctrico se ha cobrado: Faconauto exige pagos directos",
+  "titular": "Cómo proteger la batería del coche eléctrico del frío: pierde hasta un 30% de autonomía a -35 ºC",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjFVZUlpRWZSMEZaYXZPa2FMOXNRNFdjUEdPcmE3emJVdnY3Z1Z4cEV2Wk9zekx4ZWI5Q0poaFpxeWRyUEs0MWNKdlNOR3V0dkhoejlDUFNtQURZZ3dFQjNmQzlvdS1CT0NnRVp0eVNPVkFORlhINHZPVzBMNFFyVkRxM2tYOFU?oc=5"
- },
- {
-  "fecha": "2026-12-26",
-  "medio": "Motor16",
-  "titular": "La degradación de baterías de coche eléctrico sorprende: dos SUV coreanos conservan el 97% a los 100.000 km",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc3pIVFB6X1BXUzh4Q2VuZWtpWm51cDBGWFJjNzFMYjh6azUyQVhXRjZQWDFfb2FFMzZLR3lTNlJlWFVfdTJFSVNKZ2E4M0xHUlZKYzJsbmw1VXhPNENXUHVmTnFxcDJTcFNSZjJTZTJ4WTZlZjBfRzNkck5yeHY3enRB?oc=5"
- },
- {
-  "fecha": "2026-12-26",
-  "medio": "El Correo",
-  "titular": "Los requisitos: coche eléctrico, seguro específico y domicilio fiscal en la provincia",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGxTLW8wRjFOeFRGUTJJVldyaFBLZ2lUWFl2dEpaaHcwYjlPN2hZUVpMR0c5M2prTE1NWkkyT0JxaVNkd2NXQUg3aUhMN2JNYWRLeFJKcmZBNmZ0aTkzQ1hWWVhCeTc5VlBuUnU0ZXFVTHUwaUVPTVZXU0lPZFFvSDI2UFduLUoyczliMTI5RDhTSjhsZFNDSmNCU0REU0dOT3hwYnoweVN4OVdFUzE5QlBCWXdzS1hh0gG-AUFVX3lxTE9ndjY2SW9yeWRKNEg2cmlweDVjMGk3OFFqS3BWZVQ0TXoxQ0Zsb09GeGI3b0N1Z2RBX3I3dkhKX1E4NURqMjdQUS1NWkZpVWZYaThfMGxGNTFiM1pnYkdoby1XcU41aVNlS1FqZEwxZFc2cW9BWkVFaXIwWnRLTlNhQ3liY3JDRVgwN18waUxXQ0VYNl9wUkt2VUoyMmtkcWFTbjlETXVzX20zQm9CZEVwclJOZkdSeDB6S1F2Mnc?oc=5"
- },
- {
-  "fecha": "2026-12-26",
-  "medio": "Somos Eléctricos",
-  "titular": "Los coches eléctricos más deportivos para 2027: del BMW M3 eléctrico al Renault 5 Turbo 3E",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZ2JnTjFtbHVuZk9ERUtVNHAzMUNMWG5VYkNocmJjSlZsSzJLdncteVZTTndLUmtLMW9HNGtYTHdWWlpObmwwd0JiNVAtakZFdm9SbXBxaDRtbzVvU2VHdjMwUVdGN2hOX2FrTVBiN1NjVjZ3ZVQ0d3MwZHlHUnFlc1otZ3o0MnJqLXl3ZHV1Mm1nV3B6TWp1WVJZdV9XV0twSVc0aWg3Ym5iQ29aT09PZTR0Vk5HUnlfMFpaSmN5akpZUnZjeU9yNVBMV3ZXX01BSndNcFZVdjdkWjhzZ1BtYzFRdw?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEMzOHpwR2p6Um91RlczVklTS0ZSUUlGQ0JsMlVtNDdNT2QtZ0xFa0NvdHJKbU5nai1wQmk0ckl0UmJEYklDNlRyTS0yS3VIbWhvbnpCd3ktcS00ZDQyUkVTQWNhc0piZ3Z0SVE2S2JGVTZIRDVGZjBSX3ZVczFZVFdOMUx0ZjduZ0hyNA?oc=5"
  }
 ]
