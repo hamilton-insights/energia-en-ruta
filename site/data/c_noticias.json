@@ -8,10 +8,17 @@
  },
  {
   "fecha": "2026-12-31",
-  "medio": "Las Provincias",
-  "titular": "El nuevo precio de la gasolina y el diésel a partir del 1 de enero de 2027",
+  "medio": "RTVE.es",
+  "titular": "Las ayudas al combustible en enero: la gasolina pierde cinco céntimos de descuento y el diésel mantiene los 20",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYjdqUFMwOHhsQm5INTRqY1VBZmIzRm44VV9SZzV5OTZFNFQ2cXRTVk10NDJUdlpIN0ppMVhIc1M4QkxKOWJDUGYxOWQwVFJndzJOYzlTWjBlZnBWd21WNGZjNHBOTnJOckFRWjBGSzJxdWpERnQ3dVJybTZtYm5RcmgwQmE2bkFzWjNJTWRmOTU5czA1X0NmYTVB0gGfAUFVX3lxTE5GYXlKekpNU2VsYnBHMlhqSUh0MXVJT3hBU1N2N1RUV3FwZlBxdW1fOUNBd3I4ZW5tT1RBUW1qNFpvWUozbFJRdkZvUnBrVTBpcGNxc1JUWnJuTDQ0bEUxYzVoTkRFeUFVeGpaa1lyUGVQanBldlJiTUdmWVNwbDlqTXFrTUFzMDZCanNIRjNwZmt4VVdnQjFrbDB4UDNiaw?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHFKazRXX1owOXFDREw5Vjd5STM1WWZjRjBETHBrdlFVVURRLUNucFVjcUpJQmMzdGtNSWR0WFpxTHREQ004RjdkaWV5Y210Mm9BemlhdDVLTmlCRnE5Z2xod05pZHVDYUVydDE1NDlUeFlOdFh0SDNWUVY1MlJEOUNLemtPSl9DLWlBVGxRSWZ4dEFuSmhnM2hERnlUR0FGWlhsM25QeTdISUlMNmtNWGRNRDlaSkVDVGdkcTR1d3AyejNPa2tYbzVHaG9hampfZy1v?oc=5"
+ },
+ {
+  "fecha": "2026-12-31",
+  "medio": "El Confidencial",
+  "titular": "Precio de la gasolina en España desde el 1 de enero de 2027: cuánto baja la rebaja por litro y qué va a ocurrir con el diésel",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR3ZjMGl5Z0xEc1oxTjF1a1FjcVVLaVhmQXhnVC1YOFdFTkRLYVRtaVJKSmJWdTk4ZzZ4QkIySjR5bnR0YURwTkdUR1BsMFlTRFotQlFwNVcyeUtMLTV1ZktFVWN1NmV2SFZqWTVzaWRPd1ZiN1NHbGczMGF4T2hHYk4yNjJaWEtXaUZLNEZSTkdsQU1LcDIwSg?oc=5"
  },
  {
   "fecha": "2026-12-31",
@@ -22,13 +29,6 @@
  },
  {
   "fecha": "2026-12-31",
-  "medio": "RTVE.es",
-  "titular": "Las ayudas al combustible en enero: la gasolina pierde cinco céntimos de descuento y el diésel mantiene los 20",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHFKazRXX1owOXFDREw5Vjd5STM1WWZjRjBETHBrdlFVVURRLUNucFVjcUpJQmMzdGtNSWR0WFpxTHREQ004RjdkaWV5Y210Mm9BemlhdDVLTmlCRnE5Z2xod05pZHVDYUVydDE1NDlUeFlOdFh0SDNWUVY1MlJEOUNLemtPSl9DLWlBVGxRSWZ4dEFuSmhnM2hERnlUR0FGWlhsM25QeTdISUlMNmtNWGRNRDlaSkVDVGdkcTR1d3AyejNPa2tYbzVHaG9hampfZy1v?oc=5"
- },
- {
-  "fecha": "2026-12-31",
   "medio": "EL PAÍS",
   "titular": "Último día para repostar gasolina con 20 céntimos de descuento: qué más sube y baja con el cambio de año",
   "resumen": "",
@@ -36,9 +36,9 @@
  },
  {
   "fecha": "2026-12-31",
-  "medio": "Noticias Trabajo",
-  "titular": "El precio de la gasolina sube levemente pero el diésel baja más aún hasta 1,59 euros: llenar el depósito solo cuesta 87,72",
+  "medio": "EL PAÍS",
+  "titular": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQell1YmZST0p5Q0c1R3ZCT3NUamxQbTJnUlg2S3ItR0hZTXNzQW4yV2hCWllzbUczcWd5Qks4VDQzOVczN1BqQk5YeDJ0TXZlb0tXc042dDNYV2FVaHVheDdGbUlLSUFKejJrY09OVzZwWVZQSnBtMl9fcjcxMWpGRTk2dmV1QlRmOEpkWEhqdmhlTWJsQXNIRE9YQlRpWkZuVktWSHVlNi0wWmFISGd6SWtkN1hvU1ZYdUFQUjRuYklHN1hmeDFOWVJPYzdndFJSQjgzWUNCQzQtWmd3U3pXUGx3R1gxcjVKbTNtclVPTmpNVlVFSHNiT3IzUUTSAYICQVVfeXFMT1VhTm5XbmJCVmJVeEJ1MXZGTjlDaVhjX0J5V09GdmtBaTFMOUxyT0V2TW5lYTlkOXlEZ3RhMjJZSXhudzR0cjAxSVcyc1NLYi1UNEZyVFJoVVhGYUhiZWpjYWlISkRHbjRUbHBGYVJuQU5SOXNhdTBvdHlzU09OYV8yUWJ4UndJUl9uMU1BME9mLVYyczB1dkMydk56WnN5Wmc2M3ZwTVFJekdFNHg0UnRmMHMzYkduT0l6bVJpcl83cHBCeTB6T1pXbUlrUEhGZEN1UFVwZUFvVVhUbXo3MW44ekJuclZDMzAtR1hlblk0MlQyLUE2Q1V0Q2ZkUEpkVTRn?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNek9Hb0J3eVhwTlRVX3dSZXNrMms4R2w1LThCX21faUk5dG9OS0FtbG93dXVwYlhzZGgyR2I1U3h2bHNzUklTcVNDOHd3TGx4T3djc2pnTjktckFFTDJibDlVTW4zSDE0djJ4bkcxVkV2djdIcU02bEdKRFVrSjJId2tTTXlIS0FMMm85WWRrYXgxN19yV0ZJbFhOZVl2XzkxdXpmeW9wN1owSU4xZFhKT2lHYlJsdnI3T2xwcNIB0AFBVV95cUxOR2NvcXRmTGs3Y3ExRHFUUmY1VzdMYjhVdHl0MU5GSmYxZlJibGE5QUhRRWU3N09wVDBZN2lsV2tsYmlyZm5TYXhjdFV6bWF3SzEzcTFIeGhXb2R6QTV3NTdRTm1vbWdmSGNaUkxnY3MtUWhQRklGRVRKNlhaNk9fcXh5Z1dGTFdZYTN2Q3BMclZYMUhLN191THF2ejFJMElwMk1LSmlLR1o4SktubWY0OW5jOUI3SkFnNVBWMm1oaEpqMm43ZmxVaEVtYTRZWWJq?oc=5"
  }
 ]
