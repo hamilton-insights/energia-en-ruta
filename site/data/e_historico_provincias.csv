@@ -14193,3 +14193,154 @@ fecha,cod_prov,provincia,ccaa,tipo,estaciones,puntos
 2027-01-01,50,Zaragoza,Aragón,rapida,80,178
 2027-01-01,50,Zaragoza,Aragón,ultra,33,102
 2027-01-01,51,Ceuta,Ceuta,lenta,1,6
+2027-01-02,01,Álava,País Vasco,lenta,47,203
+2027-01-02,01,Álava,País Vasco,rapida,45,139
+2027-01-02,01,Álava,País Vasco,ultra,27,115
+2027-01-02,02,Albacete,Castilla-La Mancha,lenta,32,117
+2027-01-02,02,Albacete,Castilla-La Mancha,rapida,46,129
+2027-01-02,02,Albacete,Castilla-La Mancha,ultra,14,79
+2027-01-02,03,Alicante,C. Valenciana,lenta,404,1196
+2027-01-02,03,Alicante,C. Valenciana,rapida,225,535
+2027-01-02,03,Alicante,C. Valenciana,ultra,45,164
+2027-01-02,04,Almería,Andalucía,lenta,67,189
+2027-01-02,04,Almería,Andalucía,rapida,51,98
+2027-01-02,04,Almería,Andalucía,ultra,17,122
+2027-01-02,05,Ávila,Castilla y León,lenta,22,54
+2027-01-02,05,Ávila,Castilla y León,rapida,22,48
+2027-01-02,05,Ávila,Castilla y León,ultra,7,52
+2027-01-02,06,Badajoz,Extremadura,lenta,30,98
+2027-01-02,06,Badajoz,Extremadura,rapida,60,131
+2027-01-02,06,Badajoz,Extremadura,ultra,14,83
+2027-01-02,07,Illes Balears,Illes Balears,lenta,399,735
+2027-01-02,07,Illes Balears,Illes Balears,rapida,118,264
+2027-01-02,07,Illes Balears,Illes Balears,ultra,21,38
+2027-01-02,08,Barcelona,Catalunya,lenta,1017,3796
+2027-01-02,08,Barcelona,Catalunya,rapida,437,1079
+2027-01-02,08,Barcelona,Catalunya,ultra,95,401
+2027-01-02,09,Burgos,Castilla y León,lenta,56,153
+2027-01-02,09,Burgos,Castilla y León,rapida,63,134
+2027-01-02,09,Burgos,Castilla y León,ultra,38,182
+2027-01-02,10,Cáceres,Extremadura,lenta,85,164
+2027-01-02,10,Cáceres,Extremadura,rapida,59,121
+2027-01-02,10,Cáceres,Extremadura,ultra,11,94
+2027-01-02,11,Cádiz,Andalucía,lenta,141,500
+2027-01-02,11,Cádiz,Andalucía,rapida,82,189
+2027-01-02,11,Cádiz,Andalucía,ultra,30,110
+2027-01-02,12,Castellón,C. Valenciana,lenta,74,280
+2027-01-02,12,Castellón,C. Valenciana,rapida,65,141
+2027-01-02,12,Castellón,C. Valenciana,ultra,15,57
+2027-01-02,13,Ciudad Real,Castilla-La Mancha,lenta,44,149
+2027-01-02,13,Ciudad Real,Castilla-La Mancha,rapida,73,174
+2027-01-02,13,Ciudad Real,Castilla-La Mancha,ultra,15,82
+2027-01-02,14,Córdoba,Andalucía,lenta,77,203
+2027-01-02,14,Córdoba,Andalucía,rapida,53,107
+2027-01-02,14,Córdoba,Andalucía,ultra,13,41
+2027-01-02,15,A Coruña,Galicia,lenta,88,258
+2027-01-02,15,A Coruña,Galicia,rapida,72,291
+2027-01-02,15,A Coruña,Galicia,ultra,15,73
+2027-01-02,16,Cuenca,Castilla-La Mancha,lenta,17,52
+2027-01-02,16,Cuenca,Castilla-La Mancha,rapida,22,73
+2027-01-02,16,Cuenca,Castilla-La Mancha,ultra,15,74
+2027-01-02,17,Girona,Catalunya,lenta,205,526
+2027-01-02,17,Girona,Catalunya,rapida,122,311
+2027-01-02,17,Girona,Catalunya,ultra,35,116
+2027-01-02,18,Granada,Andalucía,lenta,108,392
+2027-01-02,18,Granada,Andalucía,rapida,87,198
+2027-01-02,18,Granada,Andalucía,ultra,17,140
+2027-01-02,19,Guadalajara,Castilla-La Mancha,lenta,44,103
+2027-01-02,19,Guadalajara,Castilla-La Mancha,rapida,28,53
+2027-01-02,19,Guadalajara,Castilla-La Mancha,ultra,11,31
+2027-01-02,20,Gipuzkoa,País Vasco,lenta,106,330
+2027-01-02,20,Gipuzkoa,País Vasco,rapida,64,184
+2027-01-02,20,Gipuzkoa,País Vasco,ultra,18,49
+2027-01-02,21,Huelva,Andalucía,lenta,83,213
+2027-01-02,21,Huelva,Andalucía,rapida,39,91
+2027-01-02,21,Huelva,Andalucía,ultra,4,16
+2027-01-02,22,Huesca,Aragón,lenta,48,101
+2027-01-02,22,Huesca,Aragón,rapida,40,106
+2027-01-02,22,Huesca,Aragón,ultra,4,19
+2027-01-02,23,Jaén,Andalucía,lenta,29,93
+2027-01-02,23,Jaén,Andalucía,rapida,59,118
+2027-01-02,23,Jaén,Andalucía,ultra,13,44
+2027-01-02,24,León,Castilla y León,lenta,60,137
+2027-01-02,24,León,Castilla y León,rapida,47,98
+2027-01-02,24,León,Castilla y León,ultra,9,42
+2027-01-02,25,Lleida,Catalunya,lenta,70,198
+2027-01-02,25,Lleida,Catalunya,rapida,102,267
+2027-01-02,25,Lleida,Catalunya,ultra,26,110
+2027-01-02,26,La Rioja,La Rioja,lenta,39,107
+2027-01-02,26,La Rioja,La Rioja,rapida,33,97
+2027-01-02,26,La Rioja,La Rioja,ultra,9,20
+2027-01-02,27,Lugo,Galicia,lenta,25,67
+2027-01-02,27,Lugo,Galicia,rapida,44,82
+2027-01-02,27,Lugo,Galicia,ultra,13,73
+2027-01-02,28,Madrid,Madrid,lenta,772,2825
+2027-01-02,28,Madrid,Madrid,rapida,494,1417
+2027-01-02,28,Madrid,Madrid,ultra,143,619
+2027-01-02,29,Málaga,Andalucía,lenta,213,614
+2027-01-02,29,Málaga,Andalucía,rapida,120,278
+2027-01-02,29,Málaga,Andalucía,ultra,22,102
+2027-01-02,30,Murcia,Murcia,lenta,155,490
+2027-01-02,30,Murcia,Murcia,rapida,156,332
+2027-01-02,30,Murcia,Murcia,ultra,19,124
+2027-01-02,31,Navarra,Navarra,lenta,80,273
+2027-01-02,31,Navarra,Navarra,rapida,119,260
+2027-01-02,31,Navarra,Navarra,ultra,44,128
+2027-01-02,32,Ourense,Galicia,lenta,25,55
+2027-01-02,32,Ourense,Galicia,rapida,31,58
+2027-01-02,32,Ourense,Galicia,ultra,8,52
+2027-01-02,33,Asturias,Asturias,lenta,209,432
+2027-01-02,33,Asturias,Asturias,rapida,116,290
+2027-01-02,33,Asturias,Asturias,ultra,27,78
+2027-01-02,34,Palencia,Castilla y León,lenta,28,55
+2027-01-02,34,Palencia,Castilla y León,rapida,22,55
+2027-01-02,34,Palencia,Castilla y León,ultra,7,33
+2027-01-02,35,Las Palmas,Canarias,lenta,192,528
+2027-01-02,35,Las Palmas,Canarias,rapida,121,254
+2027-01-02,35,Las Palmas,Canarias,ultra,22,147
+2027-01-02,36,Pontevedra,Galicia,lenta,62,195
+2027-01-02,36,Pontevedra,Galicia,rapida,72,167
+2027-01-02,36,Pontevedra,Galicia,ultra,20,76
+2027-01-02,37,Salamanca,Castilla y León,lenta,62,200
+2027-01-02,37,Salamanca,Castilla y León,rapida,49,109
+2027-01-02,37,Salamanca,Castilla y León,ultra,17,84
+2027-01-02,38,Santa Cruz de Tenerife,Canarias,lenta,140,406
+2027-01-02,38,Santa Cruz de Tenerife,Canarias,rapida,52,145
+2027-01-02,38,Santa Cruz de Tenerife,Canarias,ultra,8,24
+2027-01-02,39,Cantabria,Cantabria,lenta,61,215
+2027-01-02,39,Cantabria,Cantabria,rapida,59,152
+2027-01-02,39,Cantabria,Cantabria,ultra,17,77
+2027-01-02,40,Segovia,Castilla y León,lenta,33,73
+2027-01-02,40,Segovia,Castilla y León,rapida,23,56
+2027-01-02,40,Segovia,Castilla y León,ultra,9,29
+2027-01-02,41,Sevilla,Andalucía,lenta,230,678
+2027-01-02,41,Sevilla,Andalucía,rapida,120,258
+2027-01-02,41,Sevilla,Andalucía,ultra,33,145
+2027-01-02,42,Soria,Castilla y León,lenta,10,23
+2027-01-02,42,Soria,Castilla y León,rapida,13,30
+2027-01-02,42,Soria,Castilla y León,ultra,1,28
+2027-01-02,43,Tarragona,Catalunya,lenta,155,500
+2027-01-02,43,Tarragona,Catalunya,rapida,140,345
+2027-01-02,43,Tarragona,Catalunya,ultra,23,118
+2027-01-02,44,Teruel,Aragón,lenta,18,54
+2027-01-02,44,Teruel,Aragón,rapida,31,62
+2027-01-02,44,Teruel,Aragón,ultra,5,29
+2027-01-02,45,Toledo,Castilla-La Mancha,lenta,64,222
+2027-01-02,45,Toledo,Castilla-La Mancha,rapida,53,129
+2027-01-02,45,Toledo,Castilla-La Mancha,ultra,15,90
+2027-01-02,46,Valencia,C. Valenciana,lenta,370,1188
+2027-01-02,46,Valencia,C. Valenciana,rapida,290,662
+2027-01-02,46,Valencia,C. Valenciana,ultra,49,213
+2027-01-02,47,Valladolid,Castilla y León,lenta,59,166
+2027-01-02,47,Valladolid,Castilla y León,rapida,79,182
+2027-01-02,47,Valladolid,Castilla y León,ultra,15,95
+2027-01-02,48,Bizkaia,País Vasco,lenta,137,598
+2027-01-02,48,Bizkaia,País Vasco,rapida,70,237
+2027-01-02,48,Bizkaia,País Vasco,ultra,24,103
+2027-01-02,49,Zamora,Castilla y León,lenta,47,80
+2027-01-02,49,Zamora,Castilla y León,rapida,25,66
+2027-01-02,49,Zamora,Castilla y León,ultra,8,49
+2027-01-02,50,Zaragoza,Aragón,lenta,109,288
+2027-01-02,50,Zaragoza,Aragón,rapida,80,178
+2027-01-02,50,Zaragoza,Aragón,ultra,33,102
+2027-01-02,51,Ceuta,Ceuta,lenta,1,6
