@@ -1,5 +1,19 @@
 [
  {
+  "fecha": "2027-01-02",
+  "medio": "Motor16",
+  "titular": "Impuesto coche eléctrico Reino Unido: pagarás por cada kilómetro desde 2028",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXRzRllaNURtVk1QQ3FEMnZtWkM3YlJHNVdqTk5Hbm9tbXB1TzlsZm85TjhHV1JjZ2JLdnd1d1FTRTljLW00R1htRWVNeFpRa0ljUUNzM2doT0d6SDJLZWthRmRDaURFWUdPdG9Vd1VpSHY1N21UU2U1VEhqRW5BUA?oc=5"
+ },
+ {
+  "fecha": "2027-01-02",
+  "medio": "El Correo Gallego",
+  "titular": "Santiago duplica a A Coruña en puntos de recarga para coches eléctricos pese a tener menos de la mitad de habitantes",
+  "resumen": "",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaGpSMHpfbThTaDBsV1JDcllJME10S2RXM0JNblY5WFo4Q2VRQXhIejlyT25xS0RjS1BweUJWYUlrSjg1X2VKLVhHbF9DNG5lMVc5T0JOcFhiTnRncUpBb1dSMFJLOFEtaHVRei1Pd19lWFBSYk9EZDZUTWp5QUItVkV2VlBjR1dZR2dRdkxVS2pXTUVFV0VoZWpsUHotZzR1Z2RuZW9LTdIBrAFBVV95cUxNMXRmR1N4WTRzSHVKOEs1QlBFT3NuQ2FSR01aNHVoREFId2d0MWgzU3l0cXB3dmxZVXdtSnY3cklEb3I1bGZqX2NrOHBPdVVEZ01ldFFSU0ZfTTlOOE91XzJiX3RaQjhJVTdsaXMxeGVQbFlLenBxR3ZwZi1OV0tTTWdDSkVweUxHcFUwSnB5TU5kVXE5aFIxcU0xTm5hYkdwR3dSei0zbDJlc2o2?oc=5"
+ },
+ {
   "fecha": "2027-01-01",
   "medio": "Diari ARA",
   "titular": "Los 5 coches eléctricos asequibles más esperados de 2027",
@@ -22,23 +36,9 @@
  },
  {
   "fecha": "2027-01-01",
-  "medio": "Motor16",
-  "titular": "Seguro coche eléctrico 2027: cuánto cuesta frente a gasolina o diésel y cómo ahorrar",
+  "medio": "FCE, noticias sobre coches eléctricos, movilidad eléctrica",
+  "titular": "Reino Unido prepara un nuevo impuesto para los coches eléctricos: pagar por cada kilómetro recorrido",
   "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzB1TzVudGRxY2gzNGR5U0cyTlRTdXlfOW5FN3Jia1VQSDVueVB1ZDdIMk9NRDl4bVV6M2tpUVFvdXozYWRNLU5KUlVNdWhSUDFUdzdGMUtWUHZhRTdrS2kzZDFyZ1hscFpqbk9MY2w0ZlFDZUM0Z1J5WkxudkhTTFhETDFIYzdRNjhXZF9EbzI?oc=5"
- },
- {
-  "fecha": "2027-01-01",
-  "medio": "www.movilidadelectrica.es",
-  "titular": "Coches eléctricos en España: qué podría impulsar el cambio",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDh6QWxGN1c4NUxJUEJqZW1ncGMzVEFOQ2tqQnUxSzRvUTIxYmExaEpTTkJnczNfY2REd0lPMXZ4dGpISjNBX2ZoYTdzVWU1MXVUN3pTaW9vLXlhSXZubUFicVFNclpLcm5kUFZ0SU0wejhHR2JDVS1kc2hxVkdHa3BXbWdjRDNNbHczcEhnTzJJUUpwSnVwaEc1d2JhcDl6ZHc?oc=5"
- },
- {
-  "fecha": "2026-12-31",
-  "medio": "Ambientum",
-  "titular": "La UE matriculó 1,89 millones de coches 100 % eléctricos en 2025, un 29,7 % más que el año anterior",
-  "resumen": "",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0VBSG1PbW8tVW9VNUEwTWxsR3ZwTU1CX0xWWFFhRjdMRkhJR1RIelRUQzlMeldMSTljZGJZd29vbFFZTEpZN09yTlNrSGJiMGZFUTdwbnhESXl1WFdwYVBUVFJLNi1uVGpKUDkxVzZQb3A2OS1pZ21mSDV5d0JQZ0JtdFZTVXpFVmRnNHZTb2NUR2RCYzJMOERnZDhoR3c?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1RHSnFoRXpjMW1USVM1Xy1SYzVPVVR6X2V5b1BhNG9rWVdIdHA5WXBuVXU5WnROODd1amQ4cm5iaHV3MFM1eXQ3WUU4Ui1rZ0dBdGpZNHA2aTVyUTh2am5iT2tac2tvQTdXWjdheGFmMm1DV0kzODlIc3Ytd2ppRS1hWmxyTzlQOEwtemFwSXI5R2RrUm1DTkhJQVBFeUNrSDdxZzRhQ1Z5OG5MU0dKV3VZOHdLUQ?oc=5"
  }
 ]
